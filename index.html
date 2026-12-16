@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dosarul Goian: ce au omis Ministerul Mediului, Agenția de Mediu și IPM</title>
+<meta name="description" content="Ce s-a întâmplat cu deșeurile preluate la Goian și cum a verificat Agenția de Mediu rapoartele Moldcontrol. Documente, răspunsuri și întrebări rămase deschise.">
+<meta property="og:title" content="Zece promisiuni. Un singur rezultat. Dosarul Goian">
+<meta property="og:description" content="Ce s-a întâmplat cu deșeurile preluate la Goian și cum a verificat Agenția de Mediu rapoartele Moldcontrol. Documente, răspunsuri și întrebări rămase deschise.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#18202b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#18202b;      /* cerneală */
+  --ink-2:#4a5463;
+  --stone:#eceeea;    /* fundalul arhivei */
+  --paper:#ffffff;
+  --rule:#d5d9d3;
+  --stamp:#3b3f9e;    /* tuș de ștampilă oficială */
+  --alarm:#b4232a;    /* sub țintă */
+  --amber:#9a5b00;
+  --mercury:#8e99a4;
+  --kraft:#c9a66b;    /* coperta dosarului */
+  --slab:"Zilla Slab",Rockwell,Georgia,serif;
+  --sans:"Public Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--stone);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;font-variant-numeric:tabular-nums}
+a{color:var(--stamp);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--alarm)}
+:focus-visible{outline:3px solid var(--stamp);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:1.12;margin:0;letter-spacing:-.005em}
+p{margin:0 0 1em}
+
+/* bara de sus */
+.top{position:sticky;top:0;z-index:20;background:var(--ink);color:#e9ecf1}
+.top .wrap{display:flex;align-items:center;gap:28px;height:54px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--slab);font-weight:600;font-size:18px;color:#fff;text-decoration:none;white-space:nowrap}
+.brand .icon{color:var(--kraft)}
+.top nav{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{color:#b9c1cc;text-decoration:none;font-size:14.5px;white-space:nowrap}
+.top nav a:hover{color:#fff}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:64px 0 72px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(48px,7.4vw,92px);line-height:.98;letter-spacing:-.02em}
+.hero h1 span{display:block;color:#c8ccf4}
+.hero .lead{font-size:19px;color:#ccd3dd;max-width:34em;margin:26px 0 30px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:6px;font-weight:600;font-size:16px;text-decoration:none}
+.btn-primary{background:#fff;color:var(--ink)}
+.btn-primary:hover{background:#dfe3f9;color:var(--ink)}
+.btn-ghost{color:#fff;border:1px solid #4b5667}
+.btn-ghost:hover{border-color:#fff;color:#fff}
+.hero .meta{margin-top:26px;font-size:14px;color:#8f9aa8}
+
+/* registrul aprobărilor */
+.ledger{background:var(--paper);color:var(--ink);border-radius:4px;box-shadow:0 1px 0 #0003,0 22px 50px -18px #000a;padding:22px 24px 10px;position:relative}
+.ledger::before{content:"";position:absolute;inset:8px -8px -8px 8px;background:#dfe2dd;border-radius:4px;z-index:-1}
+.ledger h2{font-size:17px;font-weight:600;display:flex;align-items:center;gap:8px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.ledger h2 small{margin-left:auto;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--ink-2)}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:center;padding:13px 0;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row b{font-weight:600}
+.row .what{font-size:14px;color:var(--ink-2)}
+.row .pct{font-family:var(--slab);font-weight:700;font-size:22px;color:var(--alarm)}
+.row .pct.amb{color:var(--amber)}.row .pct.na{color:var(--mercury);font-size:16px;font-weight:500}
+.meter{grid-column:1/2;height:6px;background:#eceeea;border-radius:3px;position:relative;margin-top:2px}
+.meter i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--alarm)}
+.meter.amb i{background:var(--amber)}
+.stamp{grid-row:1/4;grid-column:2;justify-self:end;font-family:var(--slab);font-weight:700;color:var(--stamp);border:2.5px solid var(--stamp);border-radius:5px;padding:3px 9px 2px;font-size:15px;letter-spacing:.08em;transform:rotate(-7deg);text-align:center;line-height:1.15;opacity:.88;mix-blend-mode:multiply}
+.stamp small{display:block;font-family:var(--sans);font-weight:600;font-size:10.5px;letter-spacing:0}
+.legend{font-size:13px;color:var(--ink-2);margin:4px 0 12px;padding-top:10px;border-top:2px solid var(--ink);line-height:1.45}
+.meters{grid-column:1/2;display:grid;gap:6px;margin-top:4px}
+.mrow{display:grid;grid-template-columns:62px minmax(0,1fr) 62px;gap:10px;align-items:center}
+.ml{font-size:12.5px;color:var(--ink-2)}
+.mt{position:relative;height:10px;background:#eceeea;border-radius:2px}
+.mt i{position:absolute;left:0;top:0;bottom:0;border-radius:2px}
+.mt i.bad{background:var(--alarm)}.mt i.amb{background:var(--amber)}.mt i.ok{background:#25603a}
+.mt .tg{position:absolute;right:0;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.mnote{grid-column:1/-1;margin:6px 0 0;font-size:12.5px;line-height:1.45;color:var(--ink-2);background:#f6f6f2;border-left:3px solid var(--amber);padding:7px 10px}
+.mtx{font-size:13.5px;font-weight:600;color:var(--ink)}
+.mv{font-family:var(--slab);font-weight:700;font-size:16px;text-align:right}
+.mv.bad{color:var(--alarm)}.mv.amb{color:var(--amber)}.mv.ok{color:#25603a}
+.row .stamp{grid-row:1/3}
+.left{display:flex;flex-direction:column;gap:4px;min-width:0}
+@media (prefers-reduced-motion:no-preference){
+  .stamp{animation:land .42s cubic-bezier(.2,.9,.3,1.25) both}
+  .row:nth-child(2) .stamp{animation-delay:.35s}.row:nth-child(3) .stamp{animation-delay:.55s}.row:nth-child(4) .stamp{animation-delay:.75s}
+  .row:nth-child(5) .stamp{animation-delay:.95s}.row:nth-child(6) .stamp{animation-delay:1.15s}.row:nth-child(7) .stamp{animation-delay:1.35s}
+  @keyframes land{from{opacity:0;transform:rotate(-7deg) scale(1.9)}to{opacity:.88;transform:rotate(-7deg) scale(1)}}
+}
+
+/* secțiuni */
+section{padding:84px 0;border-top:1px solid var(--rule)}
+.explain{background:var(--paper)}
+.steps{list-style:none;counter-reset:st;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.steps li{counter-increment:st;position:relative;padding-top:54px}
+.steps li::before{content:counter(st);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;border:2px solid var(--stamp);color:var(--stamp);font-family:var(--slab);font-weight:700;font-size:20px;display:grid;place-items:center}
+.steps li:last-child::before{background:var(--alarm);border-color:var(--alarm);color:#fff}
+.steps b{display:block;font-family:var(--slab);font-size:20px;line-height:1.2;margin-bottom:8px}
+.steps span{display:block;font-size:15.5px;color:#2c3542}
+.why{margin:36px 0 0;max-width:880px;font-size:17px;border-left:4px solid var(--alarm);padding:4px 0 4px 20px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;align-items:end;margin-bottom:40px}
+.head h2{font-size:clamp(32px,4.2vw,46px)}
+.head p{color:var(--ink-2);margin:0;max-width:38em}
+
+/* constatări */
+.findings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.f{padding:24px 0 22px 22px;border-left:4px solid var(--alarm);border-bottom:1px solid var(--rule);position:relative}
+.f.v{border-left-color:var(--stamp)}.f.k{border-left-color:var(--ink)}
+.f .kind{font-size:14px;font-weight:600;color:var(--alarm);margin-bottom:6px}
+.f.v .kind{color:var(--stamp)}.f.k .kind{color:var(--ink-2)}
+.f h3{font-size:24px;margin-bottom:10px}
+.f p{font-size:16px;color:#2c3542}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 10px 5px 8px;background:var(--paper);border:1px solid var(--rule);border-radius:999px;font-size:13.5px;color:var(--ink);text-decoration:none;line-height:1.2}
+.chip .icon{width:16px;height:16px;color:var(--stamp)}
+.chip:hover{border-color:var(--stamp);color:var(--stamp)}
+.chip.plain{background:transparent;border-style:dashed;color:var(--ink-2)}
+
+/* ținte */
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:200px minmax(0,1fr) 210px;gap:20px;align-items:center;background:var(--paper);border-radius:4px;padding:18px 22px}
+.bar h3{font-size:19px}
+.bar .v{font-weight:600;font-size:15px;color:var(--alarm);text-align:right}
+.bar .v.amb{color:var(--amber)}
+.track{position:relative;height:14px;background:#e6e8e4;border-radius:2px}
+.fill{position:absolute;left:0;top:0;bottom:0;background:var(--alarm);border-radius:2px}
+.fill.amb{background:var(--amber)}
+.target{position:absolute;top:-7px;bottom:-7px;width:2px;background:var(--ink)}
+.bar .meta{grid-column:2/4;font-size:14px;color:var(--ink-2);margin-top:-6px}
+.key{display:flex;gap:18px;font-size:14px;color:var(--ink-2);margin:0 0 16px}
+.key i{display:inline-block;width:2px;height:14px;background:var(--ink);vertical-align:-2px;margin-right:6px}
+.law{margin-top:36px;background:var(--paper);border-left:4px solid var(--stamp);padding:22px 26px;border-radius:0 4px 4px 0;font-size:16px;max-width:880px}
+.law .chips{margin-top:14px}
+
+/* tabele */
+.tbl{overflow-x:auto;background:var(--paper);border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13.5px;font-weight:600;color:var(--ink-2);background:#f6f7f5}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12.5px;font-weight:600;margin-right:4px}
+.p-ok{background:#e3efe6;color:#25603a}.p-part{background:#fbefdc;color:var(--amber)}.p-ev{background:#f8e3e3;color:var(--alarm)}.p-ref{background:#e9eaf6;color:var(--stamp)}.p-none{background:var(--alarm);color:#fff}
+.tally{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;margin-bottom:22px;border-radius:4px;overflow:hidden}
+.tally div{background:var(--paper);padding:16px 18px}
+.tally b{display:block;font-family:var(--slab);font-size:38px;line-height:1}
+.tally span{font-size:14px;color:var(--ink-2)}
+
+/* cronologie */
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:140px minmax(0,1fr);max-width:900px}
+.tl li{display:contents}
+.tl time{font-weight:600;font-size:15px;padding:12px 18px 12px 0;text-align:right;border-right:2px solid var(--rule);color:var(--ink-2)}
+.tl p{margin:0;padding:12px 0 12px 22px;position:relative}
+.tl p::before{content:"";position:absolute;left:-7px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--stone);border:2px solid var(--ink-2)}
+.tl .hot time{color:var(--alarm)}.tl .hot p::before{background:var(--alarm);border-color:var(--alarm)}
+
+/* întrebări */
+.qs{counter-reset:q;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;border-radius:4px;overflow:hidden}
+.qs li{counter-increment:q;background:var(--paper);padding:22px 24px 22px 70px;position:relative;font-size:16px}
+.qs li::before{content:counter(q);position:absolute;left:24px;top:18px;font-family:var(--slab);font-weight:700;font-size:28px;color:var(--stamp)}
+
+/* documente: coperți de dosar */
+.folders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 28px}
+.folder{position:relative;background:var(--paper);border-radius:0 6px 6px 6px;padding:8px 0 6px;margin-top:28px;box-shadow:0 1px 0 #0001}
+.tab{position:absolute;left:0;top:-30px;height:30px;display:flex;align-items:center;gap:8px;padding:0 16px 0 12px;background:var(--kraft);color:#2b2112;border-radius:6px 10px 0 0;font-family:var(--slab);font-weight:600;font-size:16px;white-space:nowrap;max-width:100%}
+.tab .icon{width:18px;height:18px}
+.tab em{font-style:normal;font-family:var(--sans);font-weight:500;font-size:13px;opacity:.75}
+.folder ul{list-style:none;margin:0;padding:0}
+.folder li a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:11px 18px;text-decoration:none;color:var(--ink);border-bottom:1px solid #eef0ec}
+.folder li:last-child a{border-bottom:0}
+.folder li a:hover{background:#f4f5fb}
+.folder li a:hover .t{color:var(--stamp)}
+.folder .ic{width:34px;height:34px;border-radius:6px;background:#eef0fa;color:var(--stamp);display:grid;place-items:center}
+.folder .ic.r{background:#f8e7e7;color:var(--alarm)}.folder .ic.k{background:#f3ecdf;color:#7a5a1f}.folder .ic.g{background:#eceeea;color:var(--ink-2)}
+.folder .t{font-weight:600;font-size:15px;line-height:1.3}
+.folder .d{font-size:13.5px;color:var(--ink-2);line-height:1.35}
+.folder .fmt{font-size:12px;font-weight:600;color:var(--ink-2);border:1px solid var(--rule);border-radius:4px;padding:1px 6px}
+
+/* metodă */
+.method{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;border-radius:4px;overflow:hidden}
+.method div{background:var(--paper);padding:22px 24px;font-size:15.5px}
+.method h3{font-size:19px;margin-bottom:8px;display:flex;gap:8px;align-items:center}
+.method h3 .icon{color:var(--stamp)}
+.method p{margin:0}
+footer{background:var(--ink);color:#9aa4b2;padding:36px 0 48px;font-size:14px}
+footer b{color:#fff;font-family:var(--slab);font-size:17px;font-weight:600}
+
+@media (max-width:900px){
+  .hero .wrap,.head{grid-template-columns:1fr}
+  .hero .wrap{gap:44px}
+  .findings,.folders,.qs,.method{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .bar{grid-template-columns:1fr auto}
+  .bar .track{grid-column:1/3;grid-row:2}
+  .bar .meta{grid-column:1/3;margin-top:0}
+  .tally{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tally div:last-child{grid-column:1/3}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .brand span{display:none}
+  section{padding:60px 0}
+  .ledger{padding:18px 16px 6px}
+  .stamp{font-size:13px;padding:2px 7px}
+  .tl{grid-template-columns:92px minmax(0,1fr)}
+  .tl time{font-size:13.5px;padding-right:12px}
+  .qs li{padding-left:58px}
+  .steps{grid-template-columns:1fr}
+}
+.omis .sub{font-family:var(--slab);font-size:22px;margin:8px 0 18px}
+.cust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cq{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--ink);padding:18px 20px;border-radius:2px;display:flex;flex-direction:column;gap:10px}
+.cq .who{font-size:13px;font-weight:700;color:var(--ink-2)}
+.cq blockquote{margin:0;font-family:var(--slab);font-size:17.5px;line-height:1.45;flex:1}
+.cq .chip{align-self:flex-start}
+.custq{max-width:880px;margin:20px 0 40px;font-size:17px}
+.inst{display:grid;gap:28px}
+.ib{background:#fff;border:1px solid var(--rule);border-radius:4px;padding:24px 28px 10px}
+.ib h3{font-family:var(--slab);font-size:24px;margin:0 0 6px}
+.it{display:grid;grid-template-columns:190px minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid var(--rule)}
+.it p{margin:0 0 10px;max-width:780px}
+.tg2{display:inline-block;font-size:12.5px;font-weight:700;padding:4px 9px;border-radius:3px;line-height:1.3;align-self:start;justify-self:start}
+.t-c{background:#f8e3e3;color:var(--alarm)}.t-o{background:#fbefdc;color:var(--amber)}.t-n{background:#ececf6;color:var(--stamp)}.t-s{background:#efefe9;color:var(--ink)}.t-p{background:#fff;color:var(--ink-2);border:1px solid var(--rule)}.t-b{background:#e3efe6;color:#25603a}
+.tagkey{margin-top:22px;font-size:14px;color:var(--ink-2);line-height:2.2}.tagkey .tg2{margin:0 4px 0 12px}
+@media (max-width:820px){.cust{grid-template-columns:1fr}.it{grid-template-columns:1fr;gap:8px}}
+.fj{list-style:none;margin:0 0 8px;padding:0;border-left:3px solid var(--ink)}
+.fj li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:12px 0 12px 20px;border-bottom:1px solid var(--rule)}
+.fj time{font-weight:700;font-size:14px}.fj p{margin:0 0 8px;max-width:820px}
+@media (max-width:820px){.fj li{grid-template-columns:1fr;gap:4px}}
+.score{display:flex;gap:14px;margin:6px 0 22px;flex-wrap:wrap}
+.score div{background:#fff;border:1px solid var(--rule);border-top:4px solid var(--ink);padding:14px 22px;min-width:180px}
+.score b{display:block;font-family:var(--slab);font-size:40px;line-height:1}
+.score div:last-child b{color:var(--alarm)}.score div:nth-child(2) b{color:#25603a}
+.score span{font-size:14px;color:var(--ink-2)}
+.prom td{vertical-align:top}.prom td .chips{margin-top:8px}
+.note{font-size:14px;color:var(--ink-2);max-width:820px;margin-top:14px}
+.kicker{font-size:20px;line-height:1.45;color:#fff;font-weight:600;max-width:560px;margin:22px 0 18px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-reply" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15h6M9 18h4"/></symbol>
+  <symbol id="i-approve" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><circle cx="12" cy="14" r="3.6"/><path d="M10.6 14.1l1 1 1.9-2"/></symbol>
+  <symbol id="i-report" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 18v-3M12 18v-6M15 18v-2"/></symbol>
+  <symbol id="i-permit" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1"/><path d="M7 9h6M7 12h4"/><circle cx="16.5" cy="12.5" r="2"/><path d="M15.3 14.2l-.8 4.3 2-1 2 1-.8-4.3"/></symbol>
+  <symbol id="i-justice" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.8-2.9 8-7 10-4.1-2-7-5.2-7-10V6z"/><path d="M12 8v5M12 16v.01"/></symbol>
+  <symbol id="i-court" viewBox="0 0 24 24"><path d="M12 4v16M8 20h8M5 7h14"/><path d="M5 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/><path d="M19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/></symbol>
+  <symbol id="i-gov" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5"/><path d="M5.5 10v8M9.8 10v8M14.2 10v8M18.5 10v8M3 20h18"/></symbol>
+  <symbol id="i-sent" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="11" rx="1"/><path d="M3 7l7 5 7-5"/><path d="M15 19h6M18.5 16.5L21 19l-2.5 2.5"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M4 9.5h16M4 15h16M10 4v16"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 3h4M11 3v6l-6 10a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2L13 9V3"/><path d="M7.5 15h9"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+<a class="brand" href="#"><svg class="icon"><use href="#i-folder"/></svg><span>Dosarul Goian</span></a>
+<nav aria-label="Secțiuni">
+<a href="#pe-scurt">Pe scurt</a><a href="#promisiuni">Promisiuni</a><a href="#omisiuni">Ce au omis</a><a href="#constatari">Constatări</a><a href="#tinte">Ținte</a><a href="#vama">Vama</a><a href="#atributii">Atribuții</a><a href="#autorizatii">Autorizații</a><a href="#cronologie">Cronologie</a><a href="#guvern-parlament">Guvern și Parlament</a><a href="#raspunsuri">Răspunsuri</a><a href="#intrebari">Întrebări</a><a href="#documente">Documente</a><a href="#metoda">Metodă</a>
+</nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<h1>Zece promisiuni.<span>Un singur rezultat.</span></h1>
+<p class="kicker">Mercurul de la Goian, cinci luni mai târziu. Ce au promis Ministerul Mediului, Agenția de Mediu și IPM și ce au făcut, pe documentele lor.</p>
+<p class="lead">În iulie 2026, la Goian, lângă Chișinău, au fost găsite deșeuri cu mercur. Potrivit MAI, un serviciu de stat le-a strâns și le-a predat Inspectoratului pentru Protecția Mediului. Ce s-a întâmplat cu ele după aceea nu a comunicat nimeni, iar Ministerul Mediului scrie că informațiile lui nu permit concluzii despre destinația lor. Agenția de Mediu, din subordinea aceluiași minister, a aprobat rapoartele pe 2025 ale sistemului care încasează bani de la importatori ca să colecteze deșeurile, inclusiv unul pe care asociația însăși l-a declarat „realizat parțial”. Pe acest site: ce au scris instituțiile, ce au omis și unde se contrazic.</p>
+<div class="actions">
+<a class="btn btn-primary" href="#documente"><svg class="icon"><use href="#i-folder"/></svg>Deschide cele 65 de documente</a>
+<a class="btn btn-ghost" href="#promisiuni">Ce au promis și ce au făcut</a>
+</div>
+<p class="meta">Dosar pe documente oficiale, actualizat la 16 decembrie 2026. Datele personale sunt cenzurate.</p>
+</div>
+
+<div class="ledger" aria-label="Aprobările Agenției de Mediu pentru rapoartele REP 2025">
+<h2><svg class="icon"><use href="#i-approve"/></svg>Rapoartele pe 2025 ale Moldcontrol<small>cât din ținta calculată în raport</small></h2>
+<div class="row"><div class="left"><b>Deșeuri electronice (DEEE)</b><span class="what">raportul: „realizată parțial”; Agenția: „a realizat”</span></div><span class="stamp">APROBAT<small>13/877 · 10.07</small></span><div class="meters"><div class="mrow"><span class="ml">colectat</span><span class="mt"><i class="bad" style="width:75.6%"></i><b class="tg"></b></span><span class="mv bad">75,6%</span></div><div class="mrow"><span class="ml">tratat</span><span class="mt"><i class="bad" style="width:37.9%"></i><b class="tg"></b></span><span class="mv bad">37,9%</span></div></div></div>
+<div class="row"><div class="left"><b>Uleiuri uzate</b><span class="what">54,7 t colectate, 0 t tratate; aprobat ca „primul an”</span></div><span class="stamp">APROBAT<small>13/881 · 10.07</small></span><div class="meters"><div class="mrow"><span class="ml">colectat</span><span class="mt"><i class="bad" style="width:33.4%"></i><b class="tg"></b></span><span class="mv bad">33,4%</span></div><div class="mrow"><span class="ml">tratat</span><span class="mt"><i class="bad" style="width:0%"></i><b class="tg"></b></span><span class="mv bad">0 t</span></div></div></div>
+<div class="row"><div class="left"><b>Anvelope</b><span class="what">colectare peste țintă; dar cât s-a tratat, raportul spune în trei feluri</span></div><span class="stamp">APROBAT<small>13/878 · 10.07</small></span><div class="meters"><div class="mrow"><span class="ml">colectat</span><span class="mt"><i class="ok" style="width:100%"></i><b class="tg"></b></span><span class="mv ok">159,5%</span></div><div class="mrow"><span class="ml">tratat</span><span class="mtx">1.648 t, 1.138 t sau 707 t?</span></div><p class="mnote">Aceeași întrebare, „cât s-a tratat?”, are în raport trei răspunsuri: 1.648 t în rezumat, 1.138 t într-un tabel (mai mult decât s-a colectat, 1.128 t) și 707 t dacă aduni reciclarea și arderea pentru energie. Nu știm care e cea corectă. Agenția a aprobat raportul fără să spună pe care a acceptat-o.</p></div></div>
+<div class="row"><div class="left"><b>Baterii</b><span class="what">la țintă; autorizația a expirat la 07.07.2026, după anul raportat</span></div><span class="stamp">APROBAT<small>13/876 · 10.07</small></span><div class="meters"><div class="mrow"><span class="ml">colectat</span><span class="mt"><i class="ok" style="width:100%"></i><b class="tg"></b></span><span class="mv ok">101,1%</span></div></div></div>
+<div class="row"><div class="left"><b>Ambalaje</b><span class="what">la țintă; autorizația are două date de expirare în documente</span></div><span class="stamp">APROBAT<small>13/7204 · 01.07</small></span><div class="meters"><div class="mrow"><span class="ml">valorificat</span><span class="mt"><i class="ok" style="width:100%"></i><b class="tg"></b></span><span class="mv ok">100,4%</span></div></div></div>
+<div class="row"><div class="left"><b>Vehicule scoase din uz</b><span class="what">neanalizat în acest dosar</span></div><span class="stamp">APROBAT<small>13/6876 · 13.05</small></span></div>
+<p class="legend">Bara arată cât din ținta calculată chiar de asociație s-a raportat ca realizat; linia verticală este ținta. Roșu: sub țintă. Ștampila: Agenția de Mediu a aprobat raportul, cu numărul și data scrisorii. Dacă baza de calcul a asociației e cea corectă nu a confirmat nimeni; am cerut calculele acceptate.</p>
+</div>
+</div></div>
+
+<section id="pe-scurt" class="explain"><div class="wrap">
+<div class="head"><h2>Pe scurt: cum ar trebui să funcționeze</h2>
+<p>Patru pași, stabiliți prin Legea deșeurilor nr. 209/2016 și hotărârile Guvernului. Problema apare la pasul 4.</p></div>
+<ol class="steps">
+<li><b>Plătim noi, prin preț</b><span>Importatorii și producătorii de echipamente electrice, baterii, ambalaje, anvelope, uleiuri și mașini răspund legal de deșeurile produselor lor. Costul intră în prețul pe care îl plătim. Este „răspunderea extinsă a producătorului” (REP).</span></li>
+<li><b>Firmele se unesc într-un sistem colectiv</b><span>În loc să colecteze singure, firmele plătesc o contribuție unui sistem colectiv. AP „Moldcontrol” spune că reprezintă peste 6.300 de producători și importatori.</span></li>
+<li><b>Sistemul are ținte obligatorii</b><span>Guvernul stabilește ce procent din cantitatea vândută trebuie colectat și tratat anual, pe fiecare flux. De exemplu, 30% pentru echipamente electrice și anvelope, 20% pentru uleiuri.</span></li>
+<li><b>Statul verifică și aprobă raportul</b><span>Agenția de Mediu verifică raportul anual. Din decembrie 2025, regulamentele pentru anvelope, uleiuri, baterii și ambalaje spun că raportul nu se aprobă dacă țintele nu sunt îndeplinite; la deșeurile electronice, neatingerea țintei se sancționează. Inspectoratul pentru Protecția Mediului controlează pe teren, iar Ministerul Mediului răspunde de ambele.</span></li>
+</ol>
+<p class="why"><b>De ce contează.</b> Dacă un raport este aprobat fără verificare, deșeurile pentru care am plătit nu sunt colectate, nimeni nu plătește diferența, iar sistemul nu are niciun motiv să facă mai bine anul viitor. Separat, la Goian, lângă Chișinău, au fost găsite în iulie 2026 deșeuri cu mercur într-un depozit pe care, potrivit IPM și Ministerului Mediului, l-a închiriat anterior IP „Moldrec”. Cine a adus deșeurile acolo și cine răspunde stabilește ancheta penală.</p>
+</div></section>
+
+<section id="promisiuni"><div class="wrap">
+<div class="head"><h2>Ce au promis și ce s-a întâmplat</h2>
+<p>10 promisiuni publice și scrise ale Ministerului Mediului, IPM și Agenției de Mediu, din iulie până în decembrie 2026. Una singură are un rezultat comunicat: dosarul penal. Restul au rămas la „urmează”.</p></div>
+<div class="score"><div><b>10</b><span>promisiuni</span></div><div><b>1</b><span>cu rezultat comunicat</span></div><div><b>9</b><span>fără rezultat, la 16.12.2026</span></div></div>
+<div class="tbl"><table class="prom">
+<thead><tr><th>Cine, când</th><th>Ce au promis</th><th>Ce s-a întâmplat, pe documente</th><th>Stare</th></tr></thead>
+<tbody>
+<tr><td><b>Ministrul Mediului, 09.07</b></td><td>Dacă se confirmă poluarea solului, poluatorul plătește decontaminarea și remedierea; prejudiciul va fi calculat.</td><td>Niciun rezultat al probelor de sol, nicio cifră a prejudiciului, niciun plan de remediere comunicat. Ministerul, la 20.11: informațiile „nu permit formularea unor concluzii definitive”.<div class="chips"><a class="chip" href="https://provincial.md/actual/ansp-a-confirmat-prezenta-vaporilor-de-mercur-intr-un-depozit-din-goian"><svg class="icon"><use href="#i-report"/></svg>provincial.md, 09.07</a><a class="chip" href="docs/2026-11-24_MM-01-14-3872.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 01-14/3872</a></div></td><td><span class="pill p-ev">Necomunicat</span></td></tr>
+<tr><td><b>Directorul IPM, 15.07</b></td><td>Laborator independent acreditat la nivel european pentru mercurul din sol; rezultate în „plus minus 10 zile”.</td><td>Termenul a trecut de cinci luni. Rezultatele nu apar în niciun document primit.<div class="chips"><a class="chip" href="https://www.youtube.com/watch?v=tZD8v4Rk5XA&amp;t=369s"><svg class="icon"><use href="#i-eye"/></svg>TVR, min. 06:09</a><a class="chip" href="https://www.youtube.com/watch?v=tZD8v4Rk5XA&amp;t=1243s"><svg class="icon"><use href="#i-eye"/></svg>min. 20:43</a></div></td><td><span class="pill p-ev">Necomunicat</span></td></tr>
+<tr><td><b>Directorul IPM, 15.07</b></td><td>IPM face controlul, prelevă probe și transmite dosarul organelor de drept.</td><td>Denunț la Procuratură (IPM, 18.08); proces penal 20260201442 (30.09); cauza penală 2026021309 (25.11).<div class="chips"><a class="chip" href="https://www.youtube.com/watch?v=tZD8v4Rk5XA&amp;t=1050s"><svg class="icon"><use href="#i-eye"/></svg>TVR, min. 17:30</a><a class="chip" href="docs/2026-08-18_IPM-03-142.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/142</a><a class="chip" href="docs/2026-11-26_Procuratura-Riscani-cauza-2026021309.pdf"><svg class="icon"><use href="#i-reply"/></svg>Procuratura Rîșcani</a></div></td><td><span class="pill p-ok">Făcut</span></td></tr>
+<tr><td><b>Ministrul Mediului, 15.07</b></td><td>După controale: calculul prejudiciului de mediu, sancțiuni, dosare la procurori.</td><td>Dosarul penal există. Prejudiciul și sancțiunile nu au fost comunicate.<div class="chips"><a class="chip" href="https://radiomoldova.md/p/80909"><svg class="icon"><use href="#i-report"/></svg>Radio Moldova, 15.07</a></div></td><td><span class="pill p-ev">Necomunicat</span></td></tr>
+<tr><td><b>Ministrul Mediului, 22.07</b></td><td>„Urmează investigația, se face calculul prejudiciului și dosarul urmează a fi la procuratură.”</td><td>Dosarul la Procuratură: da. Calculul prejudiciului: necomunicat.<div class="chips"><a class="chip" href="https://www.youtube.com/watch?v=6CyCQP-iq4w&amp;t=2045s"><svg class="icon"><use href="#i-eye"/></svg>TVR, min. 34:05</a></div></td><td><span class="pill p-ev">Necomunicat</span></td></tr>
+<tr><td><b>Ministrul Mediului, 22.07</b></td><td>Agenții autorizați care au încasat bani pentru deșeuri „vor fi cu toți penalizați”; „vorbim practic de unul sau doi agenți economici”.</td><td>Nicio sancțiune comunicată. Nimeni nu a spus cine sunt cei „unul sau doi agenți economici”.<div class="chips"><a class="chip" href="https://www.youtube.com/watch?v=6CyCQP-iq4w&amp;t=2057s"><svg class="icon"><use href="#i-eye"/></svg>TVR, min. 34:17</a></div></td><td><span class="pill p-ev">Necomunicat</span></td></tr>
+<tr><td><b>Ministrul Mediului, 22.07</b></td><td>Trasabilitatea: de la ce agent au fost colectate deșeurile, ce facturi s-au emis, ce bani s-au plătit, de ce nu au fost tratate, ca „cel care se face vinovat să plătească”.</td><td>IPM, 18.08: trasabilitatea „urmează” să fie verificată. IPM, 16.11: control „în termenul cel mai restrâns”. Ministerul, 03.12, către Parlament: IPM „urmează să efectueze”.<div class="chips"><a class="chip" href="https://www.youtube.com/watch?v=6CyCQP-iq4w&amp;t=2415s"><svg class="icon"><use href="#i-eye"/></svg>TVR, min. 40:15</a><a class="chip" href="docs/2026-08-18_IPM-03-142.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/142</a><a class="chip" href="docs/2026-11-16_IPM-03-257.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/257</a><a class="chip" href="docs/2026-12-03_MM-07-05-4036.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 07-05/4036</a></div></td><td><span class="pill p-part">Tot „urmează”</span></td></tr>
+<tr><td><b>IPM, 18.08</b></td><td>Controale la operatorii care au deținut spații în locațiune și la cei care au preluat deșeurile.</td><td>IPM, 28.10: „urmează să fie efectuate acțiuni de control în privința operatorului economic vizat”. Rezultat necomunicat.<div class="chips"><a class="chip" href="docs/2026-08-18_IPM-03-142.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/142</a><a class="chip" href="docs/2026-10-28_IPM-03-245.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/245</a></div></td><td><span class="pill p-part">Tot „urmează”</span></td></tr>
+<tr><td><b>Ministerul Mediului, 03.12</b></td><td>Va monitoriza cazul și va informa Comisia pentru securitate națională despre rezultatele controalelor, „după finalizarea acestora”.</td><td>Controalele nu sunt finalizate, potrivit documentelor primite.<div class="chips"><a class="chip" href="docs/2026-12-03_MM-07-05-4036.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 07-05/4036</a></div></td><td><span class="pill p-part">Tot „urmează”</span></td></tr>
+<tr><td><b>Agenția de Mediu, 22.10</b></td><td>A cerut Moldcontrol conformarea formei juridice; decizia pe cererea de prelungire „va fi luată după examinarea răspunsului”.</td><td>Niciun termen, nicio decizie comunicată. Întrebarea mea din 23.10 despre termen: fără răspuns.<div class="chips"><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a><a class="chip" href="docs/2026-10-23_cerere-AM-termen-conformare.pdf"><svg class="icon"><use href="#i-sent"/></svg>Cererea mea, 23.10</a></div></td><td><span class="pill p-ev">Necomunicat</span></td></tr>
+</tbody></table></div>
+<p class="note">„Necomunicat” înseamnă că rezultatul nu apare în niciun document primit, nu că măsura sigur nu s-a făcut. Citatele din emisiunile TVR Moldova au marcajul de timp alături.</p>
+</div></section>
+<section id="omisiuni" class="omis"><div class="wrap">
+<div class="head"><h2>Ce au omis, ce au ignorat și unde se contrazic</h2>
+<p>Ministerul Mediului, Agenția de Mediu și Inspectoratul pentru Protecția Mediului, pe documentele lor. Fiecare rând are alături scrisoarea sau emisiunea din care provine. Citatele din emisiunile TVR Moldova sunt transcrise după înregistrare, cu marcajul de timp. Am trecut și ce au făcut bine. Nimic de aici nu stabilește vinovăția cuiva.</p></div>
+<h3 class="sub">Deșeurile cu mercur predate statului: trei scrisori, trei versiuni</h3>
+<div class="cust">
+<div class="cq"><span class="who">MAI · 06.11.2026</span><blockquote>„Deșeurile colectate au fost transmise IPM, iar ulterior amplasamentul a fost decontaminat.”</blockquote><a class="chip" href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf"><svg class="icon"><use href="#i-reply"/></svg>MAI 41/C-3654</a></div>
+<div class="cq"><span class="who">IPM · 18.08 și 16.11.2026</span><blockquote>Nu pomenește că a primit deșeurile. În august: trasabilitatea „urmează” să fie verificată. În noiembrie: controlul „urmează să fie efectuat în termenul cel mai restrâns”.</blockquote><a class="chip" href="docs/2026-08-18_IPM-03-142.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/142</a><a class="chip" href="docs/2026-11-16_IPM-03-257.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/257</a></div>
+<div class="cq"><span class="who">Ministerul Mediului · 20.11.2026</span><blockquote>Informațiile „nu permit formularea unor concluzii definitive privind cantitatea totală a deșeurilor, destinația acestora, existența unei eventuale contaminări”.</blockquote><a class="chip" href="docs/2026-11-24_MM-01-14-3872.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 01-14/3872</a></div>
+</div>
+<p class="custq"><b>Întrebarea care rămâne:</b> ce a primit IPM de la IGSU, unde a păstrat, cui a predat și prin ce act se poate verifica? Răspunsul la ea nu depinde de cine a produs poluarea.</p>
+
+<h3 class="sub">O asociație patronală care, din decembrie 2025, nu mai poate fi sistem colectiv</h3>
+<p class="custq" style="margin-top:0">AP „Moldcontrol” este o <b>asociație patronală</b>. Din 07.12.2025, regulamentele REP cer ca sistemul colectiv să fie o <b>asociație obștească</b> constituită după Legea nr. 86/2020, creată de cel puțin trei producători. Legea nr. 86/2020 nu se aplică patronatelor. Agenția de Mediu a scris singură că forma de asociație patronală „nu corespunde” noțiunii de sistem colectiv. Ce a urmat:</p>
+<ol class="fj">
+<li><time>07.12.2025</time><div><p>Intră în vigoare HG nr. 577/2025: sistemul colectiv este asociație obștească (Legea 86/2020), creată de cel puțin trei producători.</p><div class="chips"><a class="chip" href="https://legix.md/lege/2020/86"><svg class="icon"><use href="#i-court"/></svg>Legea 86/2020, art. 1 alin. (2)</a><a class="chip" href="https://legix.md/hotarare/2025/577-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 577/2025</a></div></div></li>
+<li><time>13.05 - 10.07.2026</time><div><p>Agenția aprobă toate cele șase rapoarte pe 2025, adresate „sistemului colectiv Asociația Patronală «MOLDCONTROL»”, la 5-7 luni după schimbarea definiției. Nicio mențiune despre forma juridică.</p><div class="chips"><a class="chip" href="docs/2026-07-10_AM-aprobare-DEEE-13-877.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/877</a><a class="chip" href="docs/2026-07-10_AM-aprobare-uleiuri-13-881.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/881</a></div></div></li>
+<li><time>21-22.10.2026</time><div><p>Cer Agenției verificarea autorizațiilor și semnalez că o asociație patronală nu poate fi asociație obștească după Legea 86/2020.</p><div class="chips"><a class="chip" href="docs/2026-10-21_cerere-AM-autorizatii.pdf"><svg class="icon"><use href="#i-sent"/></svg>Cererea mea, 21.10</a><a class="chip" href="docs/2026-10-22_cerere-MM-AM-CNA-AT560939.pdf"><svg class="icon"><use href="#i-sent"/></svg>Cererea mea, 22.10</a></div></div></li>
+<li><time>22.10.2026</time><div><p>Agenția îmi răspunde că forma de asociație patronală „nu corespunde” noțiunii de sistem colectiv și că a cerut asociației conformarea. În aceeași zi publică un anunț general: sistemele neconforme să „întreprindă măsurile necesare pentru conformare”; operatorii care colectează, transportă sau tratează deșeuri nu se iau în calcul la minimul de trei fondatori; autorizația nu se transmite unei asociații noi. Cere IPM un control inopinat.</p><div class="chips"><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a><a class="chip" href="docs/2026-10-22_AM-anunt-conformare-forma-juridica.pdf"><svg class="icon"><use href="#i-report"/></svg>Anunțul AM, 22.10.2026</a><a class="chip" href="docs/2026-10-22_AM-11-962-catre-IPM.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/962</a></div></div></li>
+<li><time>23.10.2026</time><div><p>Întreb Agenția care e termenul de conformare și ce se întâmplă dacă nu e respectat. Fără răspuns.</p><div class="chips"><a class="chip" href="docs/2026-10-23_cerere-AM-termen-conformare.pdf"><svg class="icon"><use href="#i-sent"/></svg>Cererea mea, 23.10</a></div></div></li>
+<li><time>25.11.2026</time><div><p>Moldcontrol publică „fondatorii sistemului colectiv”: trei SRL-uri, între care GMR Recycle Solutions, operatorul său contractat pentru DEEE. Potrivit anunțului Agenției, operatorii nu se iau în calcul la minimul de trei producători.</p><div class="chips"><a class="chip" href="docs/2026-11-25_Moldcontrol-fondatorii-sistemului-colectiv.pdf"><svg class="icon"><use href="#i-report"/></svg>Fondatorii, publicat de Moldcontrol</a><a class="chip" href="docs/2026-11-25_Moldcontrol-lista-operatori-autorizati.pdf"><svg class="icon"><use href="#i-report"/></svg>Lista operatorilor</a></div></div></li>
+<li><time>09.12.2026</time><div><p>Ministerul Mediului reia poziția Agenției și notează că informațiile primite de la ea nu precizează dacă a inițiat reexaminarea autorizației (art. 25 alin. (13) din Legea 209/2016). Apoi mă trimite înapoi la Agenție.</p><div class="chips"><a class="chip" href="docs/2026-12-09_MM-01-14-4110.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 01-14/4110</a></div></div></li>
+<li><time>16.12.2026</time><div><p>Niciun termen de conformare comunicat, nicio decizie publică, niciun rezultat al controlului cerut IPM. Site-ul asociației se prezintă ca „Sistem colectiv autorizat” și folosește, pe aceeași pagină, și „A.P. «Moldcontrol»”, și „A.O. «Moldcontrol»” (consultat la 16.12.2026), fără număr de autorizație. În documentele primite nu există o autorizație pe numele unei asociații obștești; potrivit anunțului Agenției, o asociație nou constituită poate activa ca sistem colectiv numai cu autorizație proprie.</p><div class="chips"></div></div></li>
+</ol>
+<p class="custq"><b>Întrebarea care rămâne:</b> dacă o asociație patronală nu poate fi sistem colectiv din 7 decembrie 2025, pe ce temei a aprobat Agenția rapoartele ei în 2026 și până când îi permite să încaseze contribuții de la producători?</p>
+<div class="inst">
+<div class="ib"><h3>Ministerul Mediului</h3><div class="it"><span class="tg2 t-o">Omisiune</span><div><p>Constată că Agenția nu i-a spus dacă a inițiat reexaminarea autorizației asociației, după ce chiar Agenția a declarat forma juridică neconformă. Nu cere Agenției să o facă; mă trimite pe mine la Agenție.</p><div class="chips"><a class="chip" href="docs/2026-12-09_MM-01-14-4110.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 01-14/4110</a></div></div></div>
+<div class="it"><span class="tg2 t-c">Contradicție</span><div><p>Scrie, la 20.11, că informațiile primite nu permit concluzii definitive despre cantitatea totală, destinația deșeurilor și existența contaminării. Cu 14 zile înainte, MAI scrisese că deșeurile au fost predate IPM, instituție subordonată Ministerului, și că locul a fost decontaminat. Ministerul nu explică diferența.</p><div class="chips"><a class="chip" href="docs/2026-11-24_MM-01-14-3872.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 01-14/3872</a><a class="chip" href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf"><svg class="icon"><use href="#i-reply"/></svg>MAI 41/C-3654</a></div></div></div>
+<div class="it"><span class="tg2 t-p">Promisiune în așteptare</span><div><p>La 22.07, la TVR Moldova, ministrul a anunțat: „Urmează investigația, se face calculul prejudiciului și dosarul urmează a fi la procuratură”, plus verificarea trasabilității: de la ce agent au fost colectate deșeurile, ce facturi s-au emis, ce bani s-au plătit, ca „cel care se face vinovat să plătească”. Despre agenții autorizați care au încasat bani: „vor fi cu toți penalizați”; „vorbim practic de unul sau doi agenți economici”. Dosarul la Procuratură s-a făcut. Calculul prejudiciului, rezultatul trasabilității și numele celor „unul sau doi agenți” nu au fost comunicate.</p><div class="chips"><a class="chip" href="https://www.youtube.com/watch?v=6CyCQP-iq4w&amp;t=2045s"><svg class="icon"><use href="#i-eye"/></svg>TVR, 22.07, min. 34:05</a><a class="chip" href="https://www.youtube.com/watch?v=6CyCQP-iq4w&amp;t=2415s"><svg class="icon"><use href="#i-eye"/></svg>min. 40:15</a></div></div></div>
+<div class="it"><span class="tg2 t-s">Verificare superficială</span><div><p>Comisiei pentru securitate națională i-a transmis, la 03.12, promisiunea IPM din 16.11, nu un rezultat.</p><div class="chips"><a class="chip" href="docs/2026-12-03_MM-07-05-4036.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 07-05/4036</a><a class="chip" href="docs/2026-11-16_IPM-03-257.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/257</a></div></div></div>
+<div class="it"><span class="tg2 t-o">Omisiune</span><div><p>Despre formularul de autorizare „eliberat 25.08.2026”, preia poziția Agenției: natura lui juridică „urmează a fi clarificată”. Nu spune cine o clarifică și până când.</p><div class="chips"><a class="chip" href="docs/2026-12-09_MM-01-14-4110.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 01-14/4110</a></div></div></div>
+<div class="it"><span class="tg2 t-b">A făcut</span><div><p>Recunoaște că este „esențială consolidarea mecanismelor de verificare a concordanței dintre cantitățile de deșeuri raportate și cantitățile efectiv colectate și gestionate” și că existența unor legături între entitățile din lanț „poate constitui un element relevant pentru verificările” autorităților (deși, singură, nu dovedește o încălcare).</p><div class="chips"><a class="chip" href="docs/2026-11-24_MM-01-14-3872.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 01-14/3872</a></div></div></div>
+<div class="it"><span class="tg2 t-b">A făcut</span><div><p>Confirmă că IPM a constatat „gestionarea neconformă a deșeurilor cu conținut de mercur” și a transmis materialele Procuraturii.</p><div class="chips"><a class="chip" href="docs/2026-11-04_MM-07-07-3638.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 07-07/3638</a></div></div></div>
+</div>
+<div class="ib"><h3>Agenția de Mediu</h3><div class="it"><span class="tg2 t-c">Contradicție</span><div><p>Scrie că, din 07.12.2025, o asociație patronală nu corespunde noțiunii de sistem colectiv. Între mai și iulie 2026 aprobase totuși toate cele șase rapoarte ale „sistemului colectiv Asociația Patronală «MOLDCONTROL»”, fără o mențiune despre forma juridică.</p><div class="chips"><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a><a class="chip" href="docs/2026-07-10_AM-aprobare-DEEE-13-877.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/877</a><a class="chip" href="docs/2026-07-10_AM-aprobare-uleiuri-13-881.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/881</a></div></div></div>
+<div class="it"><span class="tg2 t-n">Fără răspuns</span><div><p>A cerut conformarea, dar nu a comunicat nici termenul, nici consecințele. Cererea mea din 23.10 pe exact aceste întrebări: fără răspuns. Anunțul ei spune că operatorii nu se iau în calcul la minimul de trei fondatori; după ce Moldcontrol și-a publicat fondatorii, printre care operatorul său DEEE, nu am găsit nicio reacție.</p><div class="chips"><a class="chip" href="docs/2026-10-22_AM-anunt-conformare-forma-juridica.pdf"><svg class="icon"><use href="#i-report"/></svg>Anunțul AM, 22.10.2026</a><a class="chip" href="docs/2026-10-23_cerere-AM-termen-conformare.pdf"><svg class="icon"><use href="#i-sent"/></svg>Cererea mea, 23.10</a><a class="chip" href="docs/2026-11-25_Moldcontrol-fondatorii-sistemului-colectiv.pdf"><svg class="icon"><use href="#i-report"/></svg>Fondatorii, publicat de Moldcontrol</a></div></div></div>
+<div class="it"><span class="tg2 t-c">Contradicție</span><div><p>La deșeurile electronice, raportul asociației scrie „Ținta de colectare realizată parțial” (75,6%). Scrisoarea de aprobare a Agenției scrie că asociația „a realizat ținta minimă de colectare” și aprobă raportul „în temeiul pct. 94”, punctul din regulament care tratează sancțiunile.</p><div class="chips"><a class="chip" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf"><svg class="icon"><use href="#i-report"/></svg>Raportul Moldcontrol 2025</a><a class="chip" href="docs/2026-07-10_AM-aprobare-DEEE-13-877.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/877</a><a class="chip" href="https://legix.md/hotarare/2018/212-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 212/2018, pct. 93¹, 94</a></div></div></div>
+<div class="it"><span class="tg2 t-n">Fără răspuns</span><div><p>Regulamentul DEEE (pct. 93¹) cere Agenției să notifice IPM și să ceară controlul corectitudinii datelor raportate. Nu am găsit în documente că a făcut-o pentru raportul pe 2025. Am întrebat.</p><div class="chips"><a class="chip" href="https://legix.md/hotarare/2018/212-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 212/2018, pct. 93¹, 94</a></div></div></div>
+<div class="it"><span class="tg2 t-s">Verificare superficială</span><div><p>La uleiuri uzate: 33,4% din ținta calculată de asociație, 0 t tratate. Aprobat pentru că 2025 e „primul an de raportare”. Din 07.12.2025, pct. 52¹ prevede neaprobarea raportului sistemului care nu și-a îndeplinit țintele. Ce țintă a considerat Agenția aplicabilă pentru 2025 nu spune.</p><div class="chips"><a class="chip" href="docs/2026-07-10_AM-aprobare-uleiuri-13-881.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/881</a><a class="chip" href="https://legix.md/hotarare/2022/731-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 731/2022, pct. 31, 52¹</a></div></div></div>
+<div class="it"><span class="tg2 t-s">Verificare superficială</span><div><p>La ambalaje, aprobarea se face „în baza informațiilor și documentelor prezentate de entitate”, responsabilitatea pentru corectitudine revenind entității. La anvelope, același raport dă trei cifre diferite pentru cantitatea tratată (1.648,46 t, 1.138,34 t, 707,45 t); scrisoarea de aprobare menționează „recepționarea repetată” a raportului.</p><div class="chips"><a class="chip" href="docs/2026-07-01_AM-aprobare-ambalaje-13-7204.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/7204</a><a class="chip" href="docs/2026-07-10_AM-aprobare-anvelope-13-878.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/878</a><a class="chip" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf"><svg class="icon"><use href="#i-report"/></svg>Raportul Moldcontrol 2025</a></div></div></div>
+<div class="it"><span class="tg2 t-o">Omisiune</span><div><p>La 22.10 scrie că „nu a inițiat proceduri de suspendare, retragere sau reexaminare”, fără să menționeze cererea IPM din 07.09 de retragere a autorizației SRL „Moldrec Group”. Explicații de la firmă cere la 03.11, după 57 de zile.</p><div class="chips"><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a><a class="chip" href="docs/2026-11-11_AM-05-1061.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 05/1061</a></div></div></div>
+<div class="it"><span class="tg2 t-c">Contradicție</span><div><p>Despre formularul AT560939/2026: la 22.10, informațiile din el „nu corespund realității”; la 08.12, „nu poate fi exclusă generarea automatizată”, iar natura lui juridică „necesită clarificare”.</p><div class="chips"><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a><a class="chip" href="docs/2026-12-08_AM-05-1355.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 05/1355</a></div></div></div>
+<div class="it"><span class="tg2 t-c">Contradicție</span><div><p>Autorizația pentru ambalaje AM22120101: documentul publicat de asociație indică valabilitate până la 26.12.2027; lista Agenției o trece printre cele „deținute anterior”, valabilă până la 21.08.2025. Raportul pe ambalaje a fost aprobat la 01.07.2026.</p><div class="chips"><a class="chip" href="docs/2026-11-18_Moldcontrol-autorizatie-AM22120101-ambalaje.pdf"><svg class="icon"><use href="#i-permit"/></svg>Autorizația publicată de Moldcontrol</a><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a><a class="chip" href="docs/2026-07-01_AM-aprobare-ambalaje-13-7204.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/7204</a></div></div></div>
+<div class="it"><span class="tg2 t-o">Omisiune</span><div><p>Arată că forma de asociație patronală nu mai corespunde, din 07.12.2025, noțiunii de sistem colectiv și că a cerut conformarea. Termenul acordat și decizia nu le-a comunicat.</p><div class="chips"><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a></div></div></div>
+<div class="it"><span class="tg2 t-b">A făcut</span><div><p>A scris clar că expirarea unui act permisiv nu dă dreptul de a continua activitatea și că, după 07.07.2026, asociația nu are autorizație pentru baterii. A cerut IPM, la 22.10, verificarea activității și a autorizațiilor pe toate fluxurile.</p><div class="chips"><a class="chip" href="docs/2026-11-11_AM-05-1058.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 05/1058</a><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a><a class="chip" href="docs/2026-10-22_AM-11-962-catre-IPM.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/962</a></div></div></div>
+</div>
+<div class="ib"><h3>Inspectoratul pentru Protecția Mediului</h3><div class="it"><span class="tg2 t-p">Promisiune în așteptare</span><div><p>La 15.07, la TVR Moldova, directorul IPM a spus că a cerut un laborator independent acreditat la nivel european pentru mercurul din sol și că rezultatele vin în „plus minus 10 zile”. La cinci luni, rezultatele nu apar în niciun document primit.</p><div class="chips"><a class="chip" href="https://www.youtube.com/watch?v=tZD8v4Rk5XA&amp;t=369s"><svg class="icon"><use href="#i-eye"/></svg>TVR, 15.07, min. 06:09</a><a class="chip" href="https://www.youtube.com/watch?v=tZD8v4Rk5XA&amp;t=1243s"><svg class="icon"><use href="#i-eye"/></svg>min. 20:43</a></div></div></div>
+<div class="it"><span class="tg2 t-n">Fără răspuns</span><div><p>Agenția de Mediu i-a cerut, la 22.10, să verifice activitatea pentru baterii după 07.07.2026 și dacă fluxurile DEEE, ambalaje, anvelope și vehicule sunt acoperite de autorizații valabile. Niciun document nu arată ce a făcut IPM cu această cerere.</p><div class="chips"><a class="chip" href="docs/2026-10-22_AM-11-962-catre-IPM.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/962</a></div></div></div>
+<div class="it"><span class="tg2 t-o">Omisiune</span><div><p>Potrivit MAI, a primit de la IGSU deșeurile colectate la 24 și 27.07. În scrisorile IPM din dosar (august, octombrie, noiembrie) nu apar cantitatea primită, locul păstrării sau predarea mai departe. În august vorbește despre „deșeuri abandonate”.</p><div class="chips"><a class="chip" href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf"><svg class="icon"><use href="#i-reply"/></svg>MAI 41/C-3654</a><a class="chip" href="docs/2026-08-18_IPM-03-142.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/142</a><a class="chip" href="docs/2026-10-28_IPM-03-245.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/245</a><a class="chip" href="docs/2026-11-17_IPM-03-258.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/258</a></div></div></div>
+<div class="it"><span class="tg2 t-p">Promisiune în așteptare</span><div><p>Trasabilitatea deșeurilor „urmează” să fie verificată (18.08). Acțiunile de control „urmează să fie efectuate în termenul cel mai restrâns” (16.11). „Urmează să fie efectuate acțiuni de control” (17.11). Rezultatul nu l-am primit.</p><div class="chips"><a class="chip" href="docs/2026-08-18_IPM-03-142.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/142</a><a class="chip" href="docs/2026-11-16_IPM-03-257.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/257</a><a class="chip" href="docs/2026-11-17_IPM-03-258.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/258</a></div></div></div>
+<div class="it"><span class="tg2 t-s">Verificare superficială</span><div><p>La fotografia punctului de baterii din METRO Stăuceni: 18 puncte de risc, insuficient pentru un control inopinat; petiția va fi luată în calcul la controlul planificat. La cererea de a verifica toate punctele: „la etapa actuală nu există temei legal”. Legea controlului de stat (art. 19 alin. (3)) cere ca, înainte de control, să fie folosite informațiile deținute de alte autorități. Verificarea autorizațiilor pe fluxuri nu cere deplasare.</p><div class="chips"><a class="chip" href="docs/2026-10-23_sesizare-IPM-METRO-Stauceni.pdf"><svg class="icon"><use href="#i-sent"/></svg>Sesizarea METRO</a><a class="chip" href="docs/2026-11-23_IPM-04-134.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 04/134</a><a class="chip" href="docs/2026-12-02_IPM-04-145.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 04/145</a><a class="chip" href="https://legix.md/lege/2012/131"><svg class="icon"><use href="#i-court"/></svg>Legea 131/2012, art. 19</a></div></div></div>
+<div class="it"><span class="tg2 t-b">A făcut</span><div><p>În iulie a intervenit rapid: control la fața locului, sesizarea IGSU, probe de sol contractate, denunț la Procuratură.</p><div class="chips"><a class="chip" href="docs/2026-08-18_IPM-03-142.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/142</a><a class="chip" href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf"><svg class="icon"><use href="#i-reply"/></svg>MAI 41/C-3654</a></div></div></div>
+</div>
+</div>
+<div class="tagkey"><span class="tg2 t-c">Contradicție</span> două documente oficiale spun lucruri diferite <span class="tg2 t-o">Omisiune</span> lipsește o informație pe care instituția o avea <span class="tg2 t-n">Fără răspuns</span> nu există document care să arate ce s-a făcut <span class="tg2 t-s">Verificare superficială</span> decizia nu arată pe ce cifre sau temei s-a bazat <span class="tg2 t-p">Promisiune în așteptare</span> anunțat, fără rezultat comunicat <span class="tg2 t-b">A făcut</span> ce a funcționat</div>
+</div></section>
+
+<section id="constatari"><div class="wrap">
+<div class="head"><h2>Ce arată rapoartele și documentele Moldcontrol</h2>
+<p>Constatări din documentele publicate de asociație. Sunt întrebări de verificat, nu concluzii.</p></div>
+<div class="findings">
+<article class="f"><div class="kind">Alocare, nu cântărire</div>
+<h3>Același procent, la toate cele 10 categorii</h3>
+<p>Cantitatea de DEEE colectată este 22,68% din cantitatea pusă pe piață la fiecare categorie. Asta arată o repartizare proporțională a totalului, nu cântăriri pe categorii. O repartizare poate avea la bază o cantitate reală, dar raportul nu permite verificarea ei. Am cerut metoda și cântăririle.</p>
+<div class="chips"><a class="chip" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf"><svg class="icon"><use href="#i-report"/></svg>Raportul Moldcontrol 2025</a></div></article>
+
+<article class="f"><div class="kind">Cifre care nu se leagă</div>
+<h3>Anvelope: trei cantități tratate</h3>
+<p>Sinteza raportului dă 1.648,46 t tratate, secțiunea 6.1.3 dă 1.138,34 t (mai mult decât s-au colectat, 1.128,34 t), iar reciclarea plus valorificarea energetică însumează 707,45 t. Colectarea, de 1.128,34 t, depășește ținta de 707,46 t calculată în raport.</p>
+<div class="chips"><a class="chip" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf"><svg class="icon"><use href="#i-report"/></svg>Raportul Moldcontrol 2025</a><a class="chip" href="docs/2026-07-10_AM-aprobare-anvelope-13-878.pdf"><svg class="icon"><use href="#i-approve"/></svg>AM 13/878</a></div></article>
+
+<article class="f"><div class="kind">Bază de calcul</div>
+<h3>Ținta DEEE: ce ani intră în medie?</h3>
+<p>Raportul calculează ținta pe media 2022-2024. Regulamentul (HG 212/2018, pct. 34) vorbește de media anului raportat și a celor doi ani precedenți, adică 2023-2025. Nu știm ce bază a acceptat Agenția.</p>
+<div class="chips"><a class="chip" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf"><svg class="icon"><use href="#i-report"/></svg>Raportul Moldcontrol 2025</a><a class="chip" href="https://legix.md/hotarare/2018/212-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 212/2018, pct. 93¹, 94</a></div></article>
+
+<article class="f"><div class="kind">Independența selecției</div>
+<h3>Fondatori și operatori</h3>
+<p>Lista fondatorilor publicată la 25.11.2026: Ecoprime Recycle, GMR Recycle Solutions și GMC Innovation. GMR este și operatorul sistemului pentru DEEE (contract din 10.06.2024), cu locul activității pe str. Industrială 63/1, adresa sediului GMC Innovation. Procedura de selecție a operatorilor nu conține reguli privind conflictul de interese. Lista din 2026 nu arată componența de la data contractului. Ce măsuri au asigurat independența selecției? Am cerut Agenției verificarea.</p>
+<div class="chips"><a class="chip" href="docs/2026-11-25_Moldcontrol-fondatorii-sistemului-colectiv.pdf"><svg class="icon"><use href="#i-report"/></svg>Fondatorii, publicat de Moldcontrol</a><a class="chip" href="docs/2026-11-25_Moldcontrol-lista-operatori-autorizati.pdf"><svg class="icon"><use href="#i-report"/></svg>Lista operatorilor</a><a class="chip" href="docs/2026-11-25_Moldcontrol-procedura-selectie-operatori.pdf"><svg class="icon"><use href="#i-report"/></svg>Procedura de selecție</a></div></article>
+
+<article class="f"><div class="kind">Mercur</div>
+<h3>Goian: depozitul și ancheta</h3>
+<p>IPM și Ministerul Mediului arată că spațiile au fost date anterior în locațiune IP „Moldrec” ONC. Locatarul unui spațiu, generatorul deșeurilor și persoana responsabilă de prejudiciu pot fi diferiți. Procuratura Rîșcani m-a informat că la 25.11.2026 a pornit cauza penală nr. 2026021309 (art. 224 alin. (1) CP). Instituțiile se refereau anterior la procesul penal nr. 20260201442 din 30.09.2026; relația dintre cele două numere am cerut-o.</p>
+<div class="chips"><a class="chip" href="docs/2026-10-28_IPM-03-245.pdf"><svg class="icon"><use href="#i-reply"/></svg>IPM 03/245</a><a class="chip" href="docs/2026-11-04_MM-07-07-3638.pdf"><svg class="icon"><use href="#i-reply"/></svg>MM 07-07/3638</a><a class="chip" href="docs/2026-11-26_Procuratura-Riscani-cauza-2026021309.pdf"><svg class="icon"><use href="#i-justice"/></svg>Procuratura Rîșcani, 26.11</a></div></article>
+
+</div></div></section>
+
+<section id="tinte"><div class="wrap">
+<div class="head"><h2>Ce a raportat asociația pentru 2025</h2>
+<p>Cifrele din raportul publicat de AP „Moldcontrol”, recalculate. Linia neagră este ținta așa cum a calculat-o asociația. Dacă baza ei de calcul e corectă o poate confirma doar Agenția de Mediu; am cerut calculele acceptate.</p></div>
+<div class="key"><span><i></i>ținta din raport</span></div>
+<div class="bars">
+<div class="bar"><h3>DEEE, colectare</h3><div class="track"><div class="fill " style="width:75.6%"></div><div class="target" style="left:calc(100% - 2px)"></div></div><div class="v ">75,6% · aprobat ca „realizat”</div>
+<div class="meta">1.638,34 t față de 2.167,13 t (30% din media 2022-2024, după raport). Raportul: „Ținta de colectare realizată parțial”. Agenția (13/877): „a realizat ținta minimă de colectare”.</div></div>
+<div class="bar"><h3>DEEE, tratare</h3><div class="track"><div class="fill " style="width:37.9%"></div><div class="target" style="left:calc(100% - 2px)"></div></div><div class="v ">37,9% · raportul: „realizată parțial”</div>
+<div class="meta">821,52 t tratate. Procentul e raportat la ținta de colectare, cum face raportul; nu stabilește singur conformitatea cu o țintă legală de tratare.</div></div>
+<div class="bar"><h3>Uleiuri, colectare</h3><div class="track"><div class="fill " style="width:33.4%"></div><div class="target" style="left:calc(100% - 2px)"></div></div><div class="v ">33,4% · aprobat ca „primul an”</div>
+<div class="meta">54,73 t față de 163,82 t (20%, calculat de asociație). Tratat: 0 t. Regulamentul (pct. 31) prevede 20% „până în 2026”, cu realizare graduală; ce țintă a aplicat Agenția pentru 2025 nu a spus.</div></div>
+<div class="bar"><h3>Anvelope, colectare</h3><div class="track"><div class="fill ok" style="width:100%"></div><div class="target" style="left:calc(100% - 2px)"></div></div><div class="v ok">159,5% · tratarea: trei cifre</div>
+<div class="meta">1.128,34 t față de 707,46 t. Cantitatea tratată apare ca 1.648,46 t, 1.138,34 t și 707,45 t în același raport.</div></div>
+<div class="bar"><h3>Baterii, colectare</h3><div class="track"><div class="fill ok" style="width:100%"></div><div class="target" style="left:calc(100% - 2px)"></div></div><div class="v ok">101,1%</div>
+<div class="meta">439,18 t. Raportul privește 2025, an acoperit de autorizație; autorizația a expirat la 07.07.2026, iar aprobarea e din 10.07.2026.</div></div>
+<div class="bar"><h3>Ambalaje, valorificare</h3><div class="track"><div class="fill ok" style="width:100%"></div><div class="target" style="left:calc(100% - 2px)"></div></div><div class="v ok">100,01-103,74% pe material</div>
+<div class="meta">Surplus față de minim: hârtie 0,54 t din 5.482 t, plastic 4,65 t, sticlă 9,78 t, lemn 9,06 t, metal 14,41 t; metal 400,00 t și lemn 870,00 t, cifre rotunde. Pistă de audit, nu probă: am cerut certificatele de valorificare.</div></div>
+</div>
+<div class="law"><p><b>Ce spun regulamentele.</b> Hotărârea Guvernului nr. 577/2025, în vigoare din 07.12.2025, a introdus regula „Agenția de Mediu nu aprobă raportul în cazul în care sistemul colectiv” nu a îndeplinit țintele: anvelope (pct. 54¹ din HG 610/2022), uleiuri (pct. 52¹ din HG 731/2022), baterii (pct. 54 din HG 586/2020) și ambalaje, pentru tratare (pct. 61¹ din HG 561/2020). La deșeurile electronice (HG 212/2018), regulamentul nu conține o asemenea frază: neatingerea țintelor este motiv de sancțiune (pct. 94), iar Agenția trebuie să notifice IPM și să ceară controlul datelor raportate (pct. 93¹). Agenția a invocat tocmai pct. 94 ca temei al aprobării.</p>
+<div class="chips"><a class="chip" href="https://legix.md/hotarare/2018/212-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 212/2018</a><a class="chip" href="https://legix.md/hotarare/2022/731-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 731/2022</a><a class="chip" href="https://legix.md/hotarare/2022/610-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 610/2022</a><a class="chip" href="https://legix.md/hotarare/2020/561-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 561/2020</a><a class="chip" href="https://legix.md/hotarare/2025/577-guvern"><svg class="icon"><use href="#i-court"/></svg>HG 577/2025</a></div></div>
+</div></section>
+
+<section id="vama"><div class="wrap">
+<div class="head"><h2>Vama: ce se poate și ce nu se poate verifica</h2>
+<p>Am cerut Serviciului Vamal exporturile de deșeuri ale entităților grupului și, în subsidiar, datele naționale. Datele pe firme au fost refuzate, cu trimitere la art. 8 din Codul vamal. Datele naționale au venit pe 12 coduri tarifare.</p></div>
+<div class="law"><p><b>Ce lipsește din datele primite.</b> Lista Vămii nu conține codurile pentru deșeuri electronice, baterii uzate, uleiuri uzate sau anvelope uzate, exact categoriile numite în cerere. Raportul Moldcontrol pe trimestrul I 2026 indică 113,79 t DEEE „exportate spre valorificare”, iar lista operatorilor arată destinatari în România, Germania și Bulgaria. Exportatorul poate fi operatorul contractat, nu asociația. Absența unui cod din extras nu dovedește că exportul nu a existat. Dovedește doar că, din datele date publicului, nu se poate verifica.</p>
+<p>Codul vamal permite transmiterea datelor pe firmă autorităților de monitorizare sectorială și în cauze penale (art. 8 alin. (1) lit. b) și d)). Agenția de Mediu ține, în plus, notificările pentru transferurile transfrontaliere de deșeuri. Am cerut Agenției aceste notificări pentru 2025-2026 și Vămii lista codurilor incluse și criteriile de extragere.</p>
+<div class="chips"><a class="chip" href="docs/2026-10-26_Serviciul-Vamal-28-11-13191.pdf"><svg class="icon"><use href="#i-reply"/></svg>Răspunsul Vămii 28/11-13191</a><a class="chip" href="docs/2026-10-26_Serviciul-Vamal-exporturi-deseuri-2015-2026.csv"><svg class="icon"><use href="#i-data"/></svg>Datele Vămii (CSV)</a><a class="chip" href="docs/2026-10-02_Moldcontrol-raport-trimestrial-T1-2026.pdf"><svg class="icon"><use href="#i-report"/></svg>Raport T1 2026</a><a class="chip" href="docs/2026-11-25_Moldcontrol-lista-operatori-autorizati.pdf"><svg class="icon"><use href="#i-report"/></svg>Lista operatorilor</a></div></div>
+</div></section>
+
+<section id="atributii"><div class="wrap">
+<div class="head"><h2>Ce le cere legea instituțiilor</h2>
+<p>Fiecare instituție are atribuții scrise în lege și în regulamentul ei. Alături: ce a făcut efectiv în acest caz, potrivit propriilor scrisori.</p></div>
+<div class="tbl"><table>
+<tr><th>Instituție</th><th>Ce îi cere legea</th><th>Ce a făcut în acest caz</th></tr>
+<tr><td><b>Ministerul Mediului</b></td><td>Autoritatea centrală pentru gestionarea deșeurilor; exercită controlul asupra instituțiilor subordonate în privința supravegherii și controlului gestionării deșeurilor (Legea 209/2016, art. 9). Controlul executării regulamentelor REP îi revine prin IPM (de ex. HG 93/2023, pct. 3).</td><td>A redirecționat cererile către Agenție și IPM; despre Goian: informațiile „nu permit formularea unor concluzii definitive”; despre formularul din 25.08.2026: natura juridică „urmează a fi clarificată”.</td></tr>
+<tr><td><b>Agenția de Mediu</b></td><td>Emite, suspendă și retrage autorizațiile pentru gestionarea deșeurilor, ține evidența producătorilor și monitorizează rapoartele sistemelor colective (Legea 209/2016, art. 10 alin. (1); HG 549/2018). Din 07.12.2025 nu aprobă raportul sistemului colectiv care nu și-a îndeplinit țintele la anvelope, uleiuri, baterii și ambalaje (HG 577/2025); la DEEE notifică IPM și cere controlul datelor raportate (HG 212/2018, pct. 93¹).</td><td>A aprobat toate cele 6 rapoarte, inclusiv DEEE, declarat de asociație „realizat parțial”, și uleiuri, la 33% din ținta calculată de asociație; a lăsat 57 de zile fără examinare cererea IPM de retragere a autorizației Moldrec Group.</td></tr>
+<tr><td><b>Inspectoratul pentru Protecția Mediului</b></td><td>Exercită controlul și supravegherea de stat a gestionării deșeurilor, inclusiv a celor supuse răspunderii extinse a producătorului (Legea 209/2016, art. 10 alin. (2) lit. a)); examinează petițiile privind încălcarea legii (HG 548/2018). Controlul inopinat pe baza petițiilor și sesizărilor cere o evaluare a riscului; înainte de control, se folosesc informațiile deținute de alte autorități (Legea 131/2012, art. 19 alin. (2¹) și (3)).</td><td>La petițiile mele: control inopinat refuzat (18 puncte de risc) și „nu există temei legal” pentru verificarea tuturor punctelor. La cererea Agenției de Mediu din 22.10 (nr. 11/962): niciun răspuns cunoscut. Despre deșeurile primite de la IGSU: nicio mențiune în scrisorile sale.</td></tr>
+<tr><td><b>Serviciul Vamal</b></td><td>Controlează, împreună cu IPM, încărcăturile de deșeuri la export (Legea 209/2016, art. 31 alin. (4)). Poate transmite date individuale autorităților de monitorizare sectorială și în cauze penale (Cod vamal, art. 8 alin. (1) lit. b) și d)). Accesul la informația de mediu se judecă de la caz la caz, cu testul interesului public (HG 1467/2016, pct. 27; Convenția de la Aarhus).</td><td>A refuzat datele pe entități (art. 8 Cod vamal); a transmis date naționale pe 12 coduri, fără deșeuri electronice, baterii, uleiuri și anvelope uzate.</td></tr>
+<tr><td><b>Principiul „poluatorul plătește”</b></td><td>Deținătorul de deșeuri suportă costurile gestionării lor și pagubele produse (Legea 209/2016); operatorul responsabil repară dauna adusă mediului, pe baza unui plan de remediere aprobat de Agenție (Legea 107/2025 privind răspunderea de mediu).</td><td>Potrivit MAI, deșeurile de la Goian au fost colectate de IGSU, un serviciu de stat, iar amplasamentul a fost decontaminat. Intervenția de urgență a statului e normală; nu a fost comunicat costul și nici dacă s-a cerut recuperarea lui.</td></tr>
+</table></div>
+</div></section>
+
+<section id="autorizatii"><div class="wrap">
+<div class="head"><h2>Autorizațiile grupului</h2>
+<p>Situația comunicată oficial de Agenția de Mediu la 22.10.2026. Agenția a dat numerele, nu și fluxurile acoperite; cererea de copii integrale din 23.10.2026 nu a primit răspuns.</p></div>
+<div class="tbl"><table>
+<tr><th>Entitate</th><th>IDNO</th><th>Rol</th><th>Autorizații</th></tr>
+<tr><td>AP „Moldcontrol”</td><td>1018620000923</td><td>sistem colectiv REP, 6 fluxuri</td><td>În vigoare: anvelope AM23041308 (până la 07.06.2028), vehicule AM250310009 și uleiuri AM250310010 (până în 2030), DEEE AM250620008 (eliberată la 28.08.2025, valabilă până la 27.08.2030, semnată de directorul de atunci al Agenției de Mediu, Dorin Poverjuc; după 07.12.2025 titularul, asociație patronală, nu mai corespunde noțiunii de sistem colectiv). Baterii: expirată la 07.07.2026. AM20072701: expirată la 21.08.2025. Ambalaje AM22120101: Agenția o dă expirată la 21.08.2025, documentul publicat de asociație o dă valabilă până la 26.12.2027. Refuzuri în 2024: R-70, R-99.</td></tr>
+<tr><td>SRL „Moldrec Group”</td><td>1017600028461</td><td>„operator colector” pe punctele Moldcontrol</td><td>AM250714004 (2025-2030); retragere cerută de IPM la 07.09.2026</td></tr>
+<tr><td>IP „Moldrec”</td><td>1013620000799</td><td>locatar al depozitului de la Goian (2021-2024)</td><td>niciuna</td></tr>
+<tr><td>SRL „GMR Recycle Solutions”</td><td>1024600002582</td><td>-</td><td>AM24040901, AM24051001</td></tr>
+<tr><td>SRL „MRG Logistics”</td><td>1023600061780</td><td>-</td><td>niciuna</td></tr>
+<tr><td>ÎM „Emag” SRL</td><td>1005600051220</td><td>-</td><td>niciuna</td></tr>
+</table></div>
+<div class="chips" style="margin-top:16px"><a class="chip" href="docs/2026-10-22_AM-11-961.pdf"><svg class="icon"><use href="#i-reply"/></svg>AM 11/961</a><a class="chip" href="docs/2024-09-06_AM-refuz-R-70.pdf"><svg class="icon"><use href="#i-permit"/></svg>Refuz R-70</a><a class="chip" href="docs/2024-11-04_AM-refuz-R-99.pdf"><svg class="icon"><use href="#i-permit"/></svg>Refuz R-99</a><a class="chip" href="docs/2022-12-02_AM-autorizatia-AM22120101.pdf"><svg class="icon"><use href="#i-permit"/></svg>Autorizația AM22120101</a></div>
+</div></section>
+
+<section id="cronologie"><div class="wrap">
+<div class="head"><h2>Cronologie</h2>
+<p>Doar fapte cu dată din documente oficiale sau din comunicatele autorităților. Roșu: termene expirate, mercur, cauze penale.</p></div>
+<ol class="tl">
+<li><time>04.01.2024</time><p>IP „Moldrec” predă Penitenciarului nr. 10-Goian spațiile de 632,76 m² închiriate din 2021.</p></li>
+<li><time>2024</time><p>Agenția de Mediu refuză de două ori autorizarea Moldcontrol (R-70, R-99) pentru informații neprezentate.</p></li>
+<li><time>21.08.2025</time><p>Expiră autorizația generală REP a Moldcontrol (AM20072701).</p></li>
+<li><time>07.12.2025</time><p>Intră în vigoare noua definiție a sistemului colectiv: asociație obștească (HG 577/2025).</p></li>
+<li class="hot"><time>07.07.2026</time><p>Expiră autorizația Moldcontrol pentru baterii.</p></li>
+<li class="hot"><time>09.07.2026</time><p>Ministerul Mediului anunță vapori de mercur confirmați de ANSP într-un depozit din Goian; dacă se constată poluarea solului, poluatorul va suporta cheltuielile.</p></li>
+<li><time>13.05-10.07.2026</time><p>Agenția de Mediu aprobă toate cele 6 rapoarte REP 2025 ale Moldcontrol.</p></li>
+<li class="hot"><time>24, 27.07.2026</time><p>IGSU colectează deșeurile cu mercur, la cererea IPM, și i le predă. Potrivit MAI, amplasamentul este „ulterior” decontaminat, conform fișei cu date de securitate pentru mercur. Ministerul Mediului și IPM nu au confirmat în scris nici primirea, nici decontaminarea.</p></li>
+<li><time>14.08.2026</time><p>IPM depune denunț la poliție (03/135/2026).</p></li>
+<li><time>18.08.2026</time><p>IPM îmi scrie că trasabilitatea deșeurilor „urmează” să fie verificată. Nu menționează că a primit deșeurile.</p></li>
+<li><time>07.09.2026</time><p>IPM cere retragerea autorizației Moldrec Group.</p></li>
+<li class="hot"><time>30.09.2026</time><p>Pornit procesul penal 20260201442, la denunțul IPM, privind deșeurile cu mercur de la Goian.</p></li>
+<li><time>22.10.2026</time><p>Agenția de Mediu cere IPM verificarea activității Moldcontrol pentru baterii și a autorizațiilor pe fluxuri; arată că forma juridică nu mai corespunde. Fără răspuns cunoscut de la IPM.</p></li>
+<li><time>16.11.2026</time><p>IPM: acțiunile de control privind trasabilitatea „urmează să fie efectuate în termenul cel mai restrâns”.</p></li>
+<li><time>19.11.2026</time><p>CNA comunică faptul că nu au fost stabilite fapte, fără a individualiza verificările.</p></li>
+<li><time>23.11.2026</time><p>IPM refuză controlul inopinat la punctul METRO Stăuceni (18 puncte de risc).</p></li>
+<li><time>24.11.2026</time><p>Ministerul Mediului: informațiile primite „nu permit formularea unor concluzii definitive privind cantitatea totală a deșeurilor, destinația acestora, existența unei eventuale contaminări”.</p></li>
+<li class="hot"><time>25.11.2026</time><p>Procuratura Rîșcani: pornită cauza penală 2026021309, art. 224 alin. (1) Cod penal. Relația cu numărul 20260201442 nu a fost comunicată.</p></li>
+<li><time>09.12.2026</time><p>Ministerul Mediului: natura juridică a formularului din 25.08.2026 „urmează a fi clarificată”.</p></li>
+</ol>
+</div></section>
+
+<section id="guvern-parlament"><div class="wrap">
+<div class="head"><h2>Ce s-a întâmplat după scrisorile către Guvern și Parlament</h2>
+<p>Am scris Guvernului, Comisiei pentru securitate națională și Comisiei pentru mediu. Mai jos: ce a făcut fiecare și ce a rezultat, pe documentele primite.</p></div>
+<div class="tbl"><table>
+<tr><th>Unde am scris</th><th>Ce a făcut instituția</th><th>Ce a rezultat</th><th>Evaluare</th></tr>
+<tr><td><b>Guvern</b> (Cancelaria de Stat), 21.10 și 30.10</td><td>A remis sesizările Ministerului Mediului și Procuraturii Generale, cu cerere de examinare (08-06-14173, 08-06-14815).</td><td>Procuratura Generală le-a remis la 13.11 Procuraturii Rîșcani (<a href="docs/2026-11-13_PG-9-47-remitere-sesizari-Cancelaria.pdf">9-47/26</a>). După aceste demersuri, <a href="docs/2026-11-26_Procuratura-Riscani-cauza-2026021309.pdf">Procuratura Rîșcani m-a informat (26.11)</a> că la 25.11 a fost pornită cauza penală 2026021309, art. 224 alin. (1) CP.</td><td><span class="pill p-ref">redirecționare</span>fără poziție proprie; cauzalitatea nu e confirmată</td></tr>
+<tr><td><b>Comisia pentru securitate națională</b>, 23.10</td><td>A cerut informații Ministerului Afacerilor Interne, Ministerului Mediului și Procuraturii Generale (demersul CSN 05 nr. 395 din 26.10.2026, citat de Procuratura Generală ca CSN 05-385).</td><td><b>MAI</b> (<a href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf">41/C-3654</a>): singurul răspuns cu fapte noi - IGSU a colectat deșeurile la 24 și 27.07, le-a predat IPM, amplasamentul a fost decontaminat; la momentul examinării de către IGSU, probele de aer și sol erau în procesare. <b>Procuratura Generală</b> (<a href="docs/2026-11-13_PG-9-47-remitere-sesizare-Comisia-CSN.pdf">9-47/26</a>): remitere la Procuratura Rîșcani. <b>Ministerul Mediului</b> (<a href="docs/2026-12-03_MM-07-05-4036.pdf">07-05/4036</a>): IPM „urmează să efectueze” controale privind trasabilitatea deșeurilor „în termenul cel mai restrâns” (<a href="docs/2026-11-16_IPM-03-257.pdf">IPM 03/257</a> din 16.11); ministerul promite să informeze Comisia după finalizare.</td><td><span class="pill p-part">parțial</span>statul a obținut informații noi (Agenția de Mediu a transmis IPM, la 28.10, datele din sistemul „Managementul deșeurilor” despre producătorii, colectorii și valorificatorii deșeurilor cu mercur - scrisoarea 09/35/2026), dar rezultatul controlului promis nu a fost comunicat nici după o lună</td></tr>
+<tr><td><b>Comisia pentru mediu</b>, 21.10, 23.10, 30.10</td><td>Răspuns la 30.11 (<a href="docs/2026-11-30_Comisia-mediu-CM-05-317.pdf">CM-05-317</a>): competența aparține IPM și Agenției de Mediu, care „au examinat aspectele sesizate și au prezentat răspunsurile de rigoare, la solicitarea Comisiei”; text general despre cadrul normativ.</td><td>A anunțat și a ținut, la 02.12.2026, audieri publice privind implementarea art. 12 din Legea 209/2016 (răspunderea extinsă a producătorului), cu participarea sistemelor colective. Răspunsurile primite de Comisie de la IPM și Agenție nu mi-au fost comunicate.</td><td><span class="pill p-ev">evaziv</span>pe fond; <span class="pill p-ok">acțiune</span>audierile din 02.12</td></tr>
+</table></div>
+<div class="law" style="margin-top:22px"><p><b>Ce urmează să ceară cineva:</b> scrisoarea Agenției de Mediu nr. 09/35/2026, rezultatele controlului IPM privind trasabilitatea (dosarul DOSAR-IPM-2026-01267), rezultatele probelor de aer și sol, costul intervenției IGSU și sursa banilor, procesul-verbal și recomandările audierilor din 02.12.2026. Le-am cerut printr-o cerere de acces la informații.</p></div>
+</div></section>
+
+<section id="raspunsuri"><div class="wrap">
+<div class="head"><h2>Cum au răspuns instituțiile</h2>
+<p>30 de întrebări adresate între iulie și octombrie 2026. Întrebările de fond (cine a depozitat mercurul, unde e acum, ce autorizație acoperă fiecare flux, ce urmează pentru Moldcontrol) au rămas fără răspuns de fond.</p></div>
+<div class="tally">
+<div><b style="color:#25603a">8</b><span>complete</span></div>
+<div><b style="color:var(--amber)">8</b><span>parțiale</span></div>
+<div><b style="color:var(--alarm)">8</b><span>evazive sau doar redirecționate</span></div>
+<div><b style="color:var(--stamp)">4</b><span>refuzuri motivate</span></div>
+<div><b style="color:var(--alarm)">2</b><span>fără răspuns după 54 de zile</span></div>
+</div>
+<div class="tbl"><table>
+<tr><th>Instituție</th><th>Întrebarea</th><th>Răspuns</th><th>Evaluare</th></tr>
+<tr><td>Agenția de Mediu</td><td>Autorizațiile grupului, documentul din 25.08.2026</td><td><a href="docs/2026-10-22_AM-11-961.pdf">11/961</a>, în 1 zi</td><td><span class="pill p-part">parțial</span>numere fără fluxuri; omite cererea IPM</td></tr>
+<tr><td>Agenția de Mediu</td><td>Copii integrale ale celor 8 autorizații</td><td>-</td><td><span class="pill p-none">fără răspuns</span>termen legal 10 zile</td></tr>
+<tr><td>Agenția de Mediu</td><td>Termenul și consecințele conformării</td><td>-</td><td><span class="pill p-none">fără răspuns</span>termen legal 10 zile</td></tr>
+<tr><td>Ministerul Mediului</td><td>Ce entități vizează verificările de la Goian</td><td><a href="docs/2026-11-04_MM-07-07-3638.pdf">07-07/3638</a></td><td><span class="pill p-ev">evaziv</span>„nu permit formularea unei concluzii”</td></tr>
+<tr><td>Ministerul Mediului</td><td>Scrisoarea deschisă, 8 întrebări</td><td><a href="docs/2026-11-24_MM-01-14-3872.pdf">01-14/3872</a></td><td><span class="pill p-part">parțial</span>unde e mercurul: „nu permit concluzii”</td></tr>
+<tr><td>Ministerul Mediului</td><td>Legalitatea actului AT560939/2026</td><td><a href="docs/2026-12-09_MM-01-14-4110.pdf">01-14/4110</a>, în 48 de zile</td><td><span class="pill p-part">parțial</span>trimite înapoi la Agenție</td></tr>
+<tr><td>IPM</td><td>Cine este operatorul controlat la Goian</td><td><a href="docs/2026-10-28_IPM-03-245.pdf">03/245</a></td><td><span class="pill p-ev">evaziv</span>„operatorul economic vizat”</td></tr>
+<tr><td>IPM</td><td>Verificarea tuturor punctelor de colectare</td><td><a href="docs/2026-12-02_IPM-04-145.pdf">04/145</a></td><td><span class="pill p-ev">evaziv</span>„nu există temei legal”</td></tr>
+<tr><td>IPM</td><td>Punctul METRO Stăuceni</td><td><a href="docs/2026-11-23_IPM-04-134.pdf">04/134</a></td><td><span class="pill p-ref">refuz</span>scor de risc 18</td></tr>
+<tr><td>CNA</td><td>Contribuții încasate fără autorizație valabilă</td><td>C-2193/26</td><td><span class="pill p-ev">evaziv</span>fără individualizarea verificărilor</td></tr>
+<tr><td>Serviciul Vamal</td><td>Exporturile celor 6 entități</td><td><a href="docs/2026-10-26_Serviciul-Vamal-28-11-13191.pdf">28/11-13191</a></td><td><span class="pill p-ref">refuz</span>art. 8 Cod vamal; datele naționale date</td></tr>
+<tr><td>Procuratura</td><td>Sesizare art. 224 Cod penal</td><td><a href="docs/2026-10-12_Procuratura-Generala-9-47.pdf">9-47</a>, <a href="docs/2026-11-26_Procuratura-Riscani-cauza-2026021309.pdf">07-22/1</a></td><td><span class="pill p-ok">complet</span>cauză penală pornită</td></tr>
+<tr><td>MAI (prin Comisia CSN)</td><td>Situația depozitului de la Goian</td><td><a href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf">41/C-3654</a></td><td><span class="pill p-ok">complet</span>colectare IGSU, decontaminare, probe</td></tr>
+<tr><td>Comisia pentru mediu</td><td>Audieri pe cazul Goian</td><td><a href="docs/2026-11-30_Comisia-mediu-CM-05-317.pdf">CM-05-317</a></td><td><span class="pill p-ev">evaziv</span>răspuns generic</td></tr>
+</table></div>
+</div></section>
+
+<section id="intrebari"><div class="wrap">
+<div class="head"><h2>Întrebări care așteaptă răspuns</h2>
+<p>Adresate în scris instituțiilor. Răspunsurile primite vor fi publicate integral aici. Numerotate ca să poată fi citate.</p></div>
+<ol class="qs">
+<li>IPM: ce cantitate de deșeuri ați primit de la IGSU la 24 și 27 iulie, unde le-ați păstrat, cât se mai află în custodie și cui ați predat restul, cu ce act?</li>
+<li>IPM și Ministerul Mediului: care este rezultatul verificării de trasabilitate anunțate la 18 august și reluate „în termenul cel mai restrâns” la 16 noiembrie?</li>
+<li>ANSP și IPM: ce au arătat probele de aer și sol, la ce date au fost prelevate și există măsurători după decontaminare?</li>
+<li>Cine a decontaminat amplasamentul, cât a costat intervenția și s-a cerut recuperarea costului?</li>
+<li>Agenția de Mediu: pe ce cifre și pe ce temei ați scris că ținta DEEE „a fost realizată”, când raportul spune „realizată parțial”? De ce ați invocat pct. 94, care tratează sancțiunile?</li>
+<li>Agenția de Mediu: ați notificat IPM și ați cerut controlul datelor raportate la DEEE, cum prevede pct. 93¹ din HG 212/2018?</li>
+<li>Agenția de Mediu: ce țintă la uleiuri uzate ați considerat aplicabilă pentru 2025?</li>
+<li>Agenția de Mediu: autorizația pentru ambalaje AM22120101 este valabilă până la 21.08.2025 sau până la 26.12.2027?</li>
+<li>IPM: ce ați făcut cu cererea Agenției de Mediu nr. 11/962 din 22 octombrie?</li>
+<li>Agenția de Mediu: ce termen de conformare a primit asociația pentru noua definiție a sistemului colectiv și ce decizie ați luat pe autorizația Moldrec Group, cerută spre retragere de IPM la 7 septembrie?</li>
+<li>Ministerul Mediului: cum se împacă scrisoarea dvs. din 24 noiembrie cu scrisoarea MAI din 6 noiembrie despre aceleași deșeuri?</li>
+</ol>
+</div></section>
+
+<section id="documente"><div class="wrap">
+<div class="head"><h2>Toate documentele</h2>
+<p>Pasajele citate pe acest site sunt marcate cu galben în PDF-uri. Publicate integral: 42 de acte ale autorităților (inclusiv copia text a anunțului Agenției din 22.10.2026), 11 sesizări și cereri proprii, datele Vămii și 11 documente descărcate de pe site-ul Moldcontrol la 16.12.2026. Datele personale (IDNP, adresă de domiciliu, e-mail și telefoane personale) sunt eliminate din fișiere. Numele funcționarilor publici și datele persoanelor juridice rămân vizibile.</p></div>
+<div class="folders">
+
+<div class="folder"><div class="tab"><svg class="icon"><use href="#i-approve"/></svg>Aprobări rapoarte REP 2025 <em>7</em></div><ul>
+<li><a href="docs/2026-07-10_AM-aprobare-DEEE-13-877.pdf"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/877 · DEEE</span><br><span class="d">10.07.2026 · „a realizat ținta minimă de colectare”</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-07-10_AM-aprobare-uleiuri-13-881.pdf"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/881 · uleiuri</span><br><span class="d">10.07.2026 · „primul an de raportare”</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-07-10_AM-aprobare-anvelope-13-878.pdf"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/878 · anvelope</span><br><span class="d">10.07.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-07-10_AM-aprobare-baterii-13-876.pdf"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/876 · baterii</span><br><span class="d">10.07.2026, după expirarea autorizației</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-07-01_AM-aprobare-ambalaje-13-7204.pdf"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/7204 · ambalaje</span><br><span class="d">01.07.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-05-13_AM-aprobare-VSU-13-6876.pdf"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/6876 · vehicule</span><br><span class="d">13.05.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Raportul de performanță Moldcontrol 2025</span><br><span class="d">publicat de asociație pe site-ul propriu</span></span><span class="fmt">PDF</span></a></li>
+</ul></div>
+
+<div class="folder"><div class="tab"><svg class="icon"><use href="#i-reply"/></svg>Agenția de Mediu <em>9</em></div><ul>
+<li><a href="docs/2026-10-22_AM-anunt-conformare-forma-juridica.pdf"><span class="ic"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Anunț din 22.10.2026</span><br><span class="d">forma juridică a sistemelor colective (copie text)</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-12-08_AM-05-1355.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">05/1355 din 08.12.2026</span><br><span class="d">formularul din 25.08.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-11_AM-05-1061.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">05/1061 din 11.11.2026</span><br><span class="d">Moldrec Group, Goian</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-11_AM-05-1058.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">05/1058 din 11.11.2026</span><br><span class="d">puncte de colectare</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-22_AM-11-961.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">11/961 din 22.10.2026</span><br><span class="d">autorizațiile grupului, forma juridică</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-22_AM-11-962-catre-IPM.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">11/962 din 22.10.2026</span><br><span class="d">cerere de control inopinat către IPM</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2024-09-06_AM-refuz-R-70.pdf"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Refuz R-70 din 06.09.2024</span><br><span class="d">autorizarea Moldcontrol</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2024-11-04_AM-refuz-R-99.pdf"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Refuz R-99 din 04.11.2024</span><br><span class="d">autorizarea Moldcontrol</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2022-12-02_AM-autorizatia-AM22120101.pdf"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM22120101</span><br><span class="d">02.12.2022</span></span><span class="fmt">PDF</span></a></li>
+</ul></div>
+
+<div class="folder"><div class="tab"><svg class="icon"><use href="#i-reply"/></svg>Ministerul Mediului <em>7</em></div><ul>
+<li><a href="docs/2026-12-09_MM-01-14-4110.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">01-14/4110 din 09.12.2026</span><br><span class="d">legalitatea actului AT560939</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-12-03_MM-07-05-4036.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-05/4036 din 03.12.2026</span><br><span class="d">către Comisia securitate națională</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-24_MM-01-14-3872.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">01-14/3872 din 20.11.2026</span><br><span class="d">răspuns la scrisoarea deschisă</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-17_MM-01-14-3797.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">01-14/3797 din 17.11.2026</span><br><span class="d">cadrul normativ</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-04_MM-07-07-3638.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-07/3638 din 04.11.2026</span><br><span class="d">depozitul de la Goian</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-27_MM-07-07-3554.pdf"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-07/3554 din 27.10.2026</span><br><span class="d">remitere</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-19_MM-07-07-3476.pdf"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-07/3476 din 19.10.2026</span><br><span class="d">remitere</span></span><span class="fmt">PDF</span></a></li>
+</ul></div>
+
+<div class="folder"><div class="tab"><svg class="icon"><use href="#i-eye"/></svg>Inspectoratul pentru Protecția Mediului <em>7</em></div><ul>
+<li><a href="docs/2026-12-02_IPM-04-145.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">04/145 din 02.12.2026</span><br><span class="d">punctele de colectare: „nu există temei legal”</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-23_IPM-04-134.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">04/134 din 23.11.2026</span><br><span class="d">METRO Stăuceni, scor de risc 18</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-20_IPM-04-132.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">04/132 din 20.11.2026</span><br><span class="d">răspuns</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-17_IPM-03-258.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">03/258 din 17.11.2026</span><br><span class="d">răspuns</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-16_IPM-03-257.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">03/257 din 16.11.2026</span><br><span class="d">răspuns</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-28_IPM-03-245.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">03/245 din 28.10.2026</span><br><span class="d">contractele de locațiune, Goian</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-08-18_IPM-03-142.pdf"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">03/142 din 18.08.2026</span><br><span class="d">primul răspuns, sesizarea Procuraturii</span></span><span class="fmt">PDF</span></a></li>
+</ul></div>
+
+<div class="folder"><div class="tab"><svg class="icon"><use href="#i-justice"/></svg>Procuratură, poliție, CNA <em>7</em></div><ul>
+<li><a href="docs/2026-11-26_Procuratura-Riscani-cauza-2026021309.pdf"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Rîșcani, 26.11.2026</span><br><span class="d">cauza penală 2026021309</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-13_PG-9-47-remitere-sesizari-Cancelaria.pdf"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 13.11.2026</span><br><span class="d">remiterea sesizărilor primite prin Cancelaria de Stat</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-13_PG-9-47-remitere-sesizare-Comisia-CSN.pdf"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 13.11.2026</span><br><span class="d">remiterea sesizării primite prin Comisia CSN</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-21_Procuratura-Riscani-07-22.pdf"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Rîșcani, 21.10.2026</span><br><span class="d">remiterea sesizării</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-12_Procuratura-Generala-9-47.pdf"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 12.10.2026</span><br><span class="d">procesul penal 20260201442</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10_IP-Riscani-anexare-20260201442.pdf"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">IP Rîșcani</span><br><span class="d">anexare la 20260201442</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-07-30_CNA-C-1462.pdf"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">CNA C-1462/26</span><br><span class="d">30.07.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-07-24_CNA-C-1411.pdf"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">CNA C-1411/26</span><br><span class="d">24.07.2026</span></span><span class="fmt">PDF</span></a></li>
+</ul></div>
+
+<div class="folder"><div class="tab"><svg class="icon"><use href="#i-gov"/></svg>Guvern, Parlament, Vamă, instanță <em>5</em></div><ul>
+<li><a href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf"><span class="ic g"><svg class="icon"><use href="#i-gov"/></svg></span><span><span class="t">MAI 41/C-3654-2026</span><br><span class="d">06.11.2026, către Comisia pentru securitate națională</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-30_Comisia-mediu-CM-05-317.pdf"><span class="ic g"><svg class="icon"><use href="#i-gov"/></svg></span><span><span class="t">Comisia pentru mediu CM-05-317</span><br><span class="d">30.11.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-26_Serviciul-Vamal-28-11-13191.pdf"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">Serviciul Vamal 28/11-13191</span><br><span class="d">26.10.2026, refuz art. 8 Cod vamal</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-26_Serviciul-Vamal-exporturi-deseuri-2015-2026.csv"><span class="ic g"><svg class="icon"><use href="#i-data"/></svg></span><span><span class="t">Exporturi de deșeuri 2015-2026</span><br><span class="d">datele naționale transmise de Vamă</span></span><span class="fmt">CSV</span></a></li>
+<li><a href="docs/2025-12-23_Hotarare-3-639-2025-Moldcontrol-vs-SFS.pdf"><span class="ic k"><svg class="icon"><use href="#i-court"/></svg></span><span><span class="t">Hotărârea 3-639/2025</span><br><span class="d">Moldcontrol c. SFS, 23.12.2025</span></span><span class="fmt">PDF</span></a></li>
+</ul></div>
+
+<div class="folder" style="grid-column:1/-1"><div class="tab"><svg class="icon"><use href="#i-sent"/></svg>Sesizările și cererile depuse <em>11</em></div><ul style="columns:2 360px;column-gap:0">
+<li><a href="docs/2026-10-23_sesizare-comisii-parlamentare.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">Comisiile parlamentare</span><br><span class="d">23.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-23_sesizare-IPM-METRO-Stauceni.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">IPM: METRO Stăuceni</span><br><span class="d">23.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-23_sesizare-IPM-puncte-colectare.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">IPM: punctele de colectare</span><br><span class="d">23.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-23_cerere-AM-termen-conformare.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">AM: termenul de conformare</span><br><span class="d">23.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-23_cerere-AM-copii-autorizatii.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">AM: copiile autorizațiilor</span><br><span class="d">23.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-22_cerere-MM-AM-CNA-AT560939.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">MM, AM, CNA: actul AT560939</span><br><span class="d">22.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-21_scrisoare-deschisa-Parlament-Guvern-MM.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">Scrisoarea deschisă</span><br><span class="d">Parlament, Guvern, MM, 21.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-21_cerere-AM-autorizatii.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">AM: autorizațiile grupului</span><br><span class="d">21.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-21_cerere-Serviciul-Vamal.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">Serviciul Vamal: exporturi</span><br><span class="d">21.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-09_cerere-MM-Goian.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">Ministerul Mediului: Goian</span><br><span class="d">09.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-09_cerere-IPM-Goian.pdf"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">IPM: Goian</span><br><span class="d">09.10.2026</span></span><span class="fmt">PDF</span></a></li>
+</ul></div>
+<div class="folder" style="grid-column:1/-1"><div class="tab"><svg class="icon"><use href="#i-report"/></svg>Publicate de Moldcontrol pe site-ul propriu <em>11</em></div><ul style="columns:2 360px;column-gap:0">
+<li><a href="docs/2026-11-25_Moldcontrol-fondatorii-sistemului-colectiv.pdf"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Fondatorii sistemului colectiv</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-25_Moldcontrol-lista-operatori-autorizati.pdf"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Lista operatorilor contractați</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-25_Moldcontrol-procedura-selectie-operatori.pdf"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Procedura de selecție a operatorilor</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-12-01_Moldcontrol-costuri-operationale-2025.pdf"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Costuri operaționale 2025</span><br><span class="d">lei pe tonă, pe flux</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-02_Moldcontrol-raport-trimestrial-T1-2026.pdf"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Raport trimestrial T1 2026</span><br><span class="d">publicat la 02.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM250620008-DEEE.pdf"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250620008</span><br><span class="d">DEEE</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM250310010-uleiuri.pdf"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250310010</span><br><span class="d">uleiuri uzate</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM250310009-vehicule.pdf"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250310009</span><br><span class="d">vehicule scoase din uz</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM23041308-anvelope.pdf"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM23041308</span><br><span class="d">anvelope</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM21051811-baterii-expirata.pdf"><span class="ic r"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM21051811, baterii</span><br><span class="d">valabilă până la 07.07.2026, încă afișată în noiembrie</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM22120101-ambalaje.pdf"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM22120101</span><br><span class="d">ambalaje, reexaminată 2023</span></span><span class="fmt">PDF</span></a></li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="metoda"><div class="wrap">
+<div class="head"><h2>Metodă și precizări</h2><p>Cum a fost întocmit dosarul și ce nu afirmă.</p></div>
+<div class="method">
+<div><h3><svg class="icon"><use href="#i-reply"/></svg>Sursele</h3><p>Toate constatările se bazează pe documente emise de autorități (scrisori semnate, decizii, hotărâri judecătorești), pe raportul publicat de AP „Moldcontrol” și pe actele normative publicate în Monitorul Oficial. Cifrele au fost recalculate independent din tabelele raportului.</p></div>
+<div><h3><svg class="icon"><use href="#i-court"/></svg>Prezumția nevinovăției</h3><p>Nicio persoană nu este declarată vinovată. Un proces penal pornit nu înseamnă vinovăție. Unde datele indică doar o posibilitate, ea este prezentată ca întrebare sau ipoteză de verificat.</p></div>
+<div><h3><svg class="icon"><use href="#i-lock"/></svg>Cenzura</h3><p>IDNP-urile persoanelor fizice, adresa de domiciliu, adresa de e-mail și numerele de telefon personale au fost eliminate din fișiere, nu doar acoperite vizual. Prin cenzurare, semnăturile electronice ale PDF-urilor nu mai pot fi validate; originalele semnate pot fi puse la dispoziția autorităților și a jurnaliștilor.</p></div>
+<div><h3><svg class="icon"><use href="#i-scale"/></svg>Răspunsuri și rectificări</h3><p>Orice răspuns oficial primit după publicare și orice rectificare documentată se adaugă pe această pagină, integral.</p></div><div><h3><svg class="icon"><use href="#i-lock"/></svg>Ce nu am putut confirma</h3><p>Textele legale au fost consultate pe legix.md și legis.md în redacția în vigoare la data consultării; versiunile istorice pentru 2025 și dispozițiile tranzitorii ale HG 577/2025 trebuie confirmate. Nu au fost verificate: componența fondatorilor la date anterioare, legăturile din registre (necesită extrase oficiale ASP), relația dintre numerele 20260201442 și 2026021309. Semnăturile electronice din PDF-uri au fost aplatizate: numele semnatarului și data rămân vizibile, dar certificatele, care conțin codul personal al semnatarului, au fost eliminate; originalele semnate pot fi verificate la emitent. Trei documente marcate pentru uz restrictiv (Cancelaria de Stat 08-06-14173, 08-06-14815, CNA C-2193/26) și o sesizare proprie către Procuratură nu sunt publicate.</p></div><div><h3><svg class="icon"><use href="#i-eye"/></svg>Declarație de interes</h3><p>Autorul sesizărilor, Victor Cazac, a activat anterior în entitățile de colectare ale grupului (aprox. 2013-2018). Tocmai de aceea, aici sunt publicate documentele statului, nu opinii.</p></div>
+</div>
+</div></section>
+
+<footer><div class="wrap"><b>Dosarul Goian</b><br>Întocmit de Victor Cazac pe baza corespondenței oficiale din iulie-decembrie 2026. Actualizat la 16 decembrie 2026. Corecturile documentate sunt binevenite.</div></footer>
+</body>
+</html>
