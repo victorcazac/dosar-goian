@@ -364,6 +364,39 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 .gtl p{margin:2px 0 6px}
 .hg h3.sub{margin-top:22px}.hg p{max-width:40em}
 @media (max-width:860px){.gwrap{grid-template-columns:1fr}}
+
+/* v9: scară tipografică mai calmă */
+.hero h1{font-size:clamp(36px,5.4vw,64px)!important;line-height:1.02}
+.head h2{font-size:clamp(26px,3vw,34px)!important;line-height:1.15}
+h3.sub{font-size:20px;line-height:1.25}
+.pc-name{font-size:19px}
+.pc-q{font-size:16.5px}
+.qa-q{font-size:17px}
+.days b{font-size:24px}
+.qa-n{font-size:20px}
+.f h3,.findings h3{font-size:19px}
+.cq blockquote{font-size:16px}
+@media (max-width:760px){
+ body{font-size:16px}
+ .wrap{padding:0 16px}
+ .hero{padding:40px 0 48px}
+ .hero h1{font-size:34px!important}
+ .head{gap:12px;margin-bottom:24px}
+ .head h2{font-size:24px!important}
+ section{scroll-margin-top:60px}
+ .steps,.cust,.findings,.folders,.qs,.method,.gwrap{grid-template-columns:1fr!important}
+ .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .tbl table{min-width:640px}
+ #promisiuni .tbl table{min-width:0}
+ .qa-body,.pc-col{padding:12px 14px}
+ .pc-h{padding:10px 14px}
+ .why,.disc{padding:12px 14px}
+ .legend{gap:6px 14px;font-size:13px}
+ .chip{font-size:13px}
+ .top .wrap{gap:14px}
+ .brand span,.brand{font-size:16px}
+ .qa-key ul{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -1093,7 +1126,7 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 <li><a href="docs/2026-07-10_AM-aprobare-baterii-13-876.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/876 · baterii</span><br><span class="d">10.07.2026, după expirarea autorizației</span></span><span class="fmt">PDF</span></a></li>
 <li><a href="docs/2026-07-01_AM-aprobare-ambalaje-13-7204.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/7204 · ambalaje</span><br><span class="d">01.07.2026</span></span><span class="fmt">PDF</span></a></li>
 <li><a href="docs/2026-05-13_AM-aprobare-VSU-13-6876.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-approve"/></svg></span><span><span class="t">AM 13/6876 · vehicule</span><br><span class="d">13.05.2026</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Raportul de performanță Moldcontrol 2025</span><br><span class="d">publicat de asociație pe site-ul propriu</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Raportul de performanță Moldcontrol 2025</span><br><span class="d">publicat de asociație pe site-ul propriu</span></span><span class="fmt">PDF</span></a></li>
 </ul></div>
 
 <div class="folder"><div class="tab"><svg class="icon"><use href="#i-reply"/></svg>Agenția de Mediu <em>9</em></div><ul>
@@ -1103,9 +1136,9 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 <li><a href="docs/2026-11-11_AM-05-1058.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">05/1058 din 11.11.2026</span><br><span class="d">puncte de colectare</span></span><span class="fmt">PDF</span></a></li>
 <li><a href="docs/2026-10-22_AM-11-961.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">11/961 din 22.10.2026</span><br><span class="d">autorizațiile grupului, forma juridică</span></span><span class="fmt">PDF</span></a></li>
 <li><a href="docs/2026-10-22_AM-11-962-catre-IPM.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">11/962 din 22.10.2026</span><br><span class="d">cerere de control inopinat către IPM</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2024-09-06_AM-refuz-R-70.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Refuz R-70 din 06.09.2024</span><br><span class="d">autorizarea Moldcontrol</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2024-11-04_AM-refuz-R-99.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Refuz R-99 din 04.11.2024</span><br><span class="d">autorizarea Moldcontrol</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2022-12-02_AM-autorizatia-AM22120101.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM22120101</span><br><span class="d">02.12.2022</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2024-09-06_AM-refuz-R-70.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Refuz R-70 din 06.09.2024</span><br><span class="d">autorizarea Moldcontrol</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2024-11-04_AM-refuz-R-99.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Refuz R-99 din 04.11.2024</span><br><span class="d">autorizarea Moldcontrol</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2022-12-02_AM-autorizatia-AM22120101.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM22120101</span><br><span class="d">02.12.2022</span></span><span class="fmt">PDF</span></a></li>
 </ul></div>
 
 <div class="folder"><div class="tab"><svg class="icon"><use href="#i-reply"/></svg>Ministerul Mediului <em>7</em></div><ul>
@@ -1114,8 +1147,8 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 <li><a href="docs/2026-11-24_MM-01-14-3872.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">01-14/3872 din 20.11.2026</span><br><span class="d">răspuns la scrisoarea deschisă</span></span><span class="fmt">PDF</span></a></li>
 <li><a href="docs/2026-11-17_MM-01-14-3797.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">01-14/3797 din 17.11.2026</span><br><span class="d">cadrul normativ</span></span><span class="fmt">PDF</span></a></li>
 <li><a href="docs/2026-11-04_MM-07-07-3638.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-07/3638 din 04.11.2026</span><br><span class="d">depozitul de la Goian</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10-27_MM-07-07-3554.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-07/3554 din 27.10.2026</span><br><span class="d">remitere</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10-19_MM-07-07-3476.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-07/3476 din 19.10.2026</span><br><span class="d">remitere</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-27_MM-07-07-3554.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-07/3554 din 27.10.2026</span><br><span class="d">remitere</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-19_MM-07-07-3476.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">07-07/3476 din 19.10.2026</span><br><span class="d">remitere</span></span><span class="fmt">PDF</span></a></li>
 </ul></div>
 
 <div class="folder"><div class="tab"><svg class="icon"><use href="#i-eye"/></svg>Inspectoratul pentru Protecția Mediului <em>7</em></div><ul>
@@ -1129,22 +1162,22 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 </ul></div>
 
 <div class="folder"><div class="tab"><svg class="icon"><use href="#i-justice"/></svg>Procuratură, poliție, CNA <em>7</em></div><ul>
-<li><a class="lk lk-d" href="docs/2026-11-26_Procuratura-Riscani-cauza-2026021309.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Rîșcani, 26.11.2026</span><br><span class="d">cauza penală 2026021309</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-13_PG-9-47-remitere-sesizari-Cancelaria.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 13.11.2026</span><br><span class="d">remiterea sesizărilor primite prin Cancelaria de Stat</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-13_PG-9-47-remitere-sesizare-Comisia-CSN.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 13.11.2026</span><br><span class="d">remiterea sesizării primite prin Comisia CSN</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10-21_Procuratura-Riscani-07-22.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Rîșcani, 21.10.2026</span><br><span class="d">remiterea sesizării</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10-12_Procuratura-Generala-9-47.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 12.10.2026</span><br><span class="d">procesul penal 20260201442</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10_IP-Riscani-anexare-20260201442.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">IP Rîșcani</span><br><span class="d">anexare la 20260201442</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-07-30_CNA-C-1462.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">CNA C-1462/26</span><br><span class="d">30.07.2026</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-07-24_CNA-C-1411.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">CNA C-1411/26</span><br><span class="d">24.07.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-26_Procuratura-Riscani-cauza-2026021309.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Rîșcani, 26.11.2026</span><br><span class="d">cauza penală 2026021309</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-13_PG-9-47-remitere-sesizari-Cancelaria.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 13.11.2026</span><br><span class="d">remiterea sesizărilor primite prin Cancelaria de Stat</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-13_PG-9-47-remitere-sesizare-Comisia-CSN.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 13.11.2026</span><br><span class="d">remiterea sesizării primite prin Comisia CSN</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-21_Procuratura-Riscani-07-22.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Rîșcani, 21.10.2026</span><br><span class="d">remiterea sesizării</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-12_Procuratura-Generala-9-47.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">Procuratura Generală 9-47, 12.10.2026</span><br><span class="d">procesul penal 20260201442</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10_IP-Riscani-anexare-20260201442.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">IP Rîșcani</span><br><span class="d">anexare la 20260201442</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-07-30_CNA-C-1462.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">CNA C-1462/26</span><br><span class="d">30.07.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-07-24_CNA-C-1411.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-justice"/></svg></span><span><span class="t">CNA C-1411/26</span><br><span class="d">24.07.2026</span></span><span class="fmt">PDF</span></a></li>
 </ul></div>
 
 <div class="folder"><div class="tab"><svg class="icon"><use href="#i-gov"/></svg>Guvern, Parlament, Vamă, instanță <em>5</em></div><ul>
-<li><a class="lk lk-d" href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-gov"/></svg></span><span><span class="t">MAI 41/C-3654-2026</span><br><span class="d">06.11.2026, către Comisia pentru securitate națională</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-30_Comisia-mediu-CM-05-317.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-gov"/></svg></span><span><span class="t">Comisia pentru mediu CM-05-317</span><br><span class="d">30.11.2026</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10-26_Serviciul-Vamal-28-11-13191.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">Serviciul Vamal 28/11-13191</span><br><span class="d">26.10.2026, refuz art. 8 Cod vamal</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10-26_Serviciul-Vamal-exporturi-deseuri-2015-2026.csv" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-data"/></svg></span><span><span class="t">Exporturi de deșeuri 2015-2026</span><br><span class="d">datele naționale transmise de Vamă</span></span><span class="fmt">CSV</span></a></li>
-<li><a class="lk lk-d" href="docs/2025-12-23_Hotarare-3-639-2025-Moldcontrol-vs-SFS.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-court"/></svg></span><span><span class="t">Hotărârea 3-639/2025</span><br><span class="d">Moldcontrol c. SFS, 23.12.2025</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-06_MAI-41-C-3654-catre-Comisia-CSN.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-gov"/></svg></span><span><span class="t">MAI 41/C-3654-2026</span><br><span class="d">06.11.2026, către Comisia pentru securitate națională</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-30_Comisia-mediu-CM-05-317.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-gov"/></svg></span><span><span class="t">Comisia pentru mediu CM-05-317</span><br><span class="d">30.11.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-26_Serviciul-Vamal-28-11-13191.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-reply"/></svg></span><span><span class="t">Serviciul Vamal 28/11-13191</span><br><span class="d">26.10.2026, refuz art. 8 Cod vamal</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-26_Serviciul-Vamal-exporturi-deseuri-2015-2026.csv" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-data"/></svg></span><span><span class="t">Exporturi de deșeuri 2015-2026</span><br><span class="d">datele naționale transmise de Vamă</span></span><span class="fmt">CSV</span></a></li>
+<li><a href="docs/2025-12-23_Hotarare-3-639-2025-Moldcontrol-vs-SFS.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-court"/></svg></span><span><span class="t">Hotărârea 3-639/2025</span><br><span class="d">Moldcontrol c. SFS, 23.12.2025</span></span><span class="fmt">PDF</span></a></li>
 </ul></div>
 
 <div class="folder" style="grid-column:1/-1"><div class="tab"><svg class="icon"><use href="#i-sent"/></svg>Sesizările și cererile depuse <em>11</em></div><ul style="columns:2 360px;column-gap:0">
@@ -1161,17 +1194,17 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 <li><a href="docs/2026-10-09_cerere-IPM-Goian.pdf" target="_blank" rel="noopener"><span class="ic"><svg class="icon"><use href="#i-sent"/></svg></span><span><span class="t">IPM: Goian</span><br><span class="d">09.10.2026</span></span><span class="fmt">PDF</span></a></li>
 </ul></div>
 <div class="folder" style="grid-column:1/-1"><div class="tab"><svg class="icon"><use href="#i-report"/></svg>Publicate de Moldcontrol pe site-ul propriu <em>11</em></div><ul style="columns:2 360px;column-gap:0">
-<li><a class="lk lk-d" href="docs/2026-11-25_Moldcontrol-fondatorii-sistemului-colectiv.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Fondatorii sistemului colectiv</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-25_Moldcontrol-lista-operatori-autorizati.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Lista operatorilor contractați</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-25_Moldcontrol-procedura-selectie-operatori.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Procedura de selecție a operatorilor</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-12-01_Moldcontrol-costuri-operationale-2025.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Costuri operaționale 2025</span><br><span class="d">lei pe tonă, pe flux</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-10-02_Moldcontrol-raport-trimestrial-T1-2026.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Raport trimestrial T1 2026</span><br><span class="d">publicat la 02.10.2026</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-18_Moldcontrol-autorizatie-AM250620008-DEEE.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250620008</span><br><span class="d">DEEE</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-18_Moldcontrol-autorizatie-AM250310010-uleiuri.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250310010</span><br><span class="d">uleiuri uzate</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-18_Moldcontrol-autorizatie-AM250310009-vehicule.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250310009</span><br><span class="d">vehicule scoase din uz</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-18_Moldcontrol-autorizatie-AM23041308-anvelope.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM23041308</span><br><span class="d">anvelope</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-18_Moldcontrol-autorizatie-AM21051811-baterii-expirata.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM21051811, baterii</span><br><span class="d">valabilă până la 07.07.2026, încă afișată în noiembrie</span></span><span class="fmt">PDF</span></a></li>
-<li><a class="lk lk-d" href="docs/2026-11-18_Moldcontrol-autorizatie-AM22120101-ambalaje.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM22120101</span><br><span class="d">ambalaje, reexaminată 2023</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-25_Moldcontrol-fondatorii-sistemului-colectiv.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Fondatorii sistemului colectiv</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-25_Moldcontrol-lista-operatori-autorizati.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Lista operatorilor contractați</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-25_Moldcontrol-procedura-selectie-operatori.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Procedura de selecție a operatorilor</span><br><span class="d">publicat la 25.11.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-12-01_Moldcontrol-costuri-operationale-2025.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Costuri operaționale 2025</span><br><span class="d">lei pe tonă, pe flux</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-10-02_Moldcontrol-raport-trimestrial-T1-2026.pdf" target="_blank" rel="noopener"><span class="ic k"><svg class="icon"><use href="#i-report"/></svg></span><span><span class="t">Raport trimestrial T1 2026</span><br><span class="d">publicat la 02.10.2026</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM250620008-DEEE.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250620008</span><br><span class="d">DEEE</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM250310010-uleiuri.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250310010</span><br><span class="d">uleiuri uzate</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM250310009-vehicule.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM250310009</span><br><span class="d">vehicule scoase din uz</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM23041308-anvelope.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM23041308</span><br><span class="d">anvelope</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM21051811-baterii-expirata.pdf" target="_blank" rel="noopener"><span class="ic r"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM21051811, baterii</span><br><span class="d">valabilă până la 07.07.2026, încă afișată în noiembrie</span></span><span class="fmt">PDF</span></a></li>
+<li><a href="docs/2026-11-18_Moldcontrol-autorizatie-AM22120101-ambalaje.pdf" target="_blank" rel="noopener"><span class="ic g"><svg class="icon"><use href="#i-permit"/></svg></span><span><span class="t">Autorizația AM22120101</span><br><span class="d">ambalaje, reexaminată 2023</span></span><span class="fmt">PDF</span></a></li>
 </ul></div>
 </div>
 </div></section>
