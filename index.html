@@ -57,7 +57,7 @@ p{margin:0 0 1em}
 .top nav a:hover{color:#fff}
 
 /* hero */
-.hero{background:var(--ink);color:#fff;padding:64px 0 72px;overflow:hidden}
+.hero{background:var(--ink);color:#fff;padding:64px 0 72px;overflow:clip}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:56px;align-items:center}
 .hero h1{font-size:clamp(48px,7.4vw,92px);line-height:.98;letter-spacing:-.02em}
 .hero h1 span{display:block;color:#c8ccf4}
@@ -431,6 +431,14 @@ h3.sub{font-size:20px;line-height:1.25}
 .upd p{margin:0 0 12px}
 .upd-q{border-left:4px solid var(--stamp);background:#fff;margin:6px 0 16px;padding:12px 16px;font-size:15.5px}
 .upd-ol{padding-left:22px}.upd-ol li{margin-bottom:8px}
+
+/* coloane sticky pe desktop: coloana scurtă rămâne vizibilă cât derulezi coloana lungă */
+@media (min-width:901px){
+.hero .wrap{align-items:start}
+.hero .wrap>div:first-child{position:sticky;top:86px}
+.gwrap>*{position:sticky;top:76px}
+.it>:first-child,.qa>.qa-meta{position:sticky;top:70px;align-self:start}
+}
 </style>
 </head>
 <body>
