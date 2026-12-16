@@ -282,9 +282,9 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 .qa-bar{display:flex;height:16px;border-radius:2px;overflow:hidden;gap:2px;margin-bottom:10px}
 .qa-sum-t{margin:0}
 .qa-filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
-.f{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;cursor:pointer;color:var(--ink)}
-.f b{margin-left:4px}
-.f.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.qf{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;cursor:pointer;color:var(--ink)}
+.qf b{margin-left:4px}
+.qf.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .qa-list{display:flex;flex-direction:column;gap:12px}
 .qa{display:grid;grid-template-columns:190px minmax(0,1fr);background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--mercury)}
 .qa[hidden]{display:none}
@@ -307,7 +307,7 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 .q-ref{background:#ebebeb;color:#3e4450}.seg.q-ref{background:#8e99a4}
 .q-none{background:var(--alarm);color:#fff}.seg.q-none{background:#6e1015}
 .q-rect{background:#eef0e2;color:#545a1e}.seg.q-rect{background:#a3a85a}
-.f.q-ok b{color:#25603a}.f.on b{color:#fff}
+.qf.q-ok b{color:#25603a}.qf.on b{color:#fff}
 .qa.t-ok{border-left-color:#2f7a48}.qa.t-part{border-left-color:#d49a3a}.qa.t-ev{border-left-color:#d9686d}.qa.t-omis{border-left-color:var(--alarm)}
 .qa.t-redir{border-left-color:#8d91d1}.qa.t-ref{border-left-color:#8e99a4}.qa.t-none{border-left-color:#6e1015;background:#fff7f7}.qa.t-rect{border-left-color:#a3a85a}
 .qa-key{margin-top:18px;font-size:15px}.qa-key summary{cursor:pointer;font-weight:600}
@@ -327,6 +327,9 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 #promisiuni .days{display:inline-block;margin-left:8px}#promisiuni .days b{display:inline;font-size:20px;margin-right:4px}
 .score{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.score div{min-width:0;padding:10px 12px}.score b{font-size:30px}
 }
+
+.findings.odds article.f{border-top-color:var(--amber)}
+.f.odd .life{font-size:15px;background:#f6f4ee;border-left:3px solid var(--kraft);padding:8px 12px;margin:10px 0 12px}
 </style>
 </head>
 <body>
@@ -529,7 +532,19 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 <p>IPM și Ministerul Mediului arată că spațiile au fost date anterior în locațiune IP „Moldrec” ONC. Locatarul unui spațiu, generatorul deșeurilor și persoana responsabilă de prejudiciu pot fi diferiți. Procuratura Rîșcani m-a informat că la 25.11.2026 a pornit cauza penală nr. 2026021309 (art. 224 alin. (1) CP). Instituțiile se refereau anterior la procesul penal nr. 20260201442 din 30.09.2026; relația dintre cele două numere am cerut-o.</p>
 <div class="chips"><a class="chip cd" href="docs/2026-10-28_IPM-03-245.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>IPM 03/245</a><a class="chip cd" href="docs/2026-11-04_MM-07-07-3638.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>MM 07-07/3638</a><a class="chip cd" href="docs/2026-11-26_Procuratura-Riscani-cauza-2026021309.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>Procuratura Rîșcani, 26.11</a></div></article>
 
-</div></div></section>
+</div>
+<h3 class="sub" style="margin-top:44px">Ce ar observa un inspector: cifre prea rotunde, prea exacte</h3>
+<p class="custq" style="margin-top:0">Curiozități din rapoartele publicate de asociație, care în cântăriri reale aproape nu apar. Luate separat, fiecare poate avea o explicație (estimări, alocări, rotunjiri, certificate cumpărate de la operatori). Luate împreună, arată că o parte din cifre par calculate pornind de la ținte, nu cântărite. Nu sunt dovezi de fals. Sunt motivul pentru care documentele primare trebuie cerute: tichete de cântar, avize de însoțire, certificate de tratare.</p>
+<div class="findings odds">
+<article class="f odd"><div class="kind">DEEE tratate</div><h3>Tone întregi la nouă categorii din zece</h3><p>Cantitățile tratate pe categorii sunt 65,00 t, 40,00 t, 272,00 t, 56,00 t, 32,00 t, 10,00 t, 10,00 t, 10,00 t și 50,00 t. Categoriile 7, 8 și 9 au exact câte 10,00 t fiecare. Singura cu zecimale este categoria 1 (276,52 t), care aduce totalul la 821,52 t.</p><p class="life"><b>În viața reală:</b> un cântar dă kilograme, nu tone rotunde. Nouă loturi diferite de deșeuri electronice nu ies toate la tonă fixă.</p><div class="chips"><a class="chip cd" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>Raportul 2025</a></div></article>
+<article class="f odd"><div class="kind">DEEE valorificate și reciclate</div><h3>Procentele sunt date, tonele sunt calculate</h3><p>Pentru fiecare categorie, raportul dă un procent întreg de valorificare (95%, 91%, 96%...) și de reciclare (88%, 85%, 84%...). Tonele valorificate și reciclate sunt exact tonele tratate înmulțite cu acest procent: 65,00 t × 91% = 59,15 t; 272,00 t × 69% = 187,68 t; 10,00 t × 81% = 8,10 t.</p><p class="life"><b>În viața reală:</b> procentul rezultă din cântărirea materialelor ieșite din instalație. Aici e invers: procentul pare stabilit întâi, iar cantitatea dedusă din el.</p><div class="chips"><a class="chip cd" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>Raportul 2025</a></div></article>
+<article class="f odd"><div class="kind">Anvelope</div><h3>Rezultatul cade exact pe țintă și exact pe minimele legii</h3><p>Reciclare 176,86 t plus valorificare energetică 530,59 t fac 707,45 t, cu 10 kg sub ținta de 707,46 t. Împărțirea este exact 25% și 75%, adică exact proporțiile minime din regulament.</p><p class="life"><b>În viața reală:</b> o instalație de tratare nu știe care e ținta legală a clientului. Rezultatul ei real nu iese la 10 kg de țintă și la procentele minime din lege.</p><div class="chips"><a class="chip cd" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>Raportul 2025</a></div></article>
+<article class="f odd"><div class="kind">Ambalaje</div><h3>Cinci materiale, toate abia peste țintă</h3><p>Hârtie 100,01%, plastic 100,40%, sticlă 100,60%, lemn 101,05%, metal 103,74%. La hârtie, surplusul e de 0,54 t din 5.482 t. Metalul (400,00 t) și lemnul (870,00 t) sunt cifre rotunde.</p><p class="life"><b>În viața reală:</b> colectarea nu se oprește singură la ținta legală, la toate materialele deodată. O asemenea potrivire apare de obicei când cantitatea se stabilește pornind de la țintă, de exemplu prin cumpărarea de certificate de valorificare. Asta poate fi legal, dar trebuie arătat.</p><div class="chips"><a class="chip cd" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>Raportul 2025</a></div></article>
+<article class="f odd"><div class="kind">Baterii</div><h3>Colectat egal cu tratat, la kilogram; ambele categorii abia peste țintă</h3><p>Colectat: 439,184 t. Tratat: 439,184 t. Pe categorii, realizarea este 103,86% și 100,83%: 47,474 t față de 45,711 t și 391,71 t față de 388,499 t.</p><p class="life"><b>În viața reală:</b> între colectare și tratare există stocuri, pierderi la sortare și decalaje de la un an la altul. Egalitatea la kilogram e greu de obținut în practică; de obicei arată că o cifră a fost preluată din cealaltă.</p><div class="chips"><a class="chip cd" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>Raportul 2025</a></div></article>
+<article class="f odd"><div class="kind">Vehicule scoase din uz</div><h3>Aceleași rate de reciclare, la zecimală, în doi ani diferiți</h3><p>În 2025: reutilizare și reciclare 83,7%, reutilizare și valorificare 86,8%. În trimestrul I 2026, cu alte cinci vehicule: tot 83,7% și 86,8%. Tot în T1 2026, cantitatea tratată (7,68 t) este exact 80% din cea colectată (9,6 t). În 2025, vehiculele colectate (11) sunt exact ținta (11).</p><p class="life"><b>În viața reală:</b> loturi diferite de mașini, de mărci și vârste diferite, nu dau aceleași procente la zecimală. Raportul T1 notează că ratele „vor fi confirmate”, deci par preluate, nu măsurate pe acest lot.</p><div class="chips"><a class="chip cd" href="docs/2026-10-02_Moldcontrol-raport-performanta-REP-2025.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>Raportul 2025</a><a class="chip cd" href="docs/2026-10-02_Moldcontrol-raport-trimestrial-T1-2026.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg>Raportul T1 2026</a></div></article>
+</div>
+<aside class="why"><div class="why-h"><svg class="icon"><use href="#i-alert"/></svg>De ce contează</div><p>Din scrisorile de aprobare nu reiese că Agenția de Mediu ar fi cerut tichetele de cântar sau certificatele de tratare. IPM are dreptul să le verifice la operatori. Dacă cifrele sunt calculate pornind de la ținte, aprobarea raportului confirmă doar o socoteală, nu o reciclare.</p></aside>
+</div></section>
 
 <section id="tinte"><div class="wrap">
 <div class="head"><h2>Ce a raportat asociația pentru 2025</h2>
@@ -644,7 +659,7 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 
 <div class="qa-sum"><div class="qa-bar"><span class="seg q-ok" style="flex:8" title="Complet: 8"></span><span class="seg q-part" style="flex:7" title="Parțial: 7"></span><span class="seg q-ev" style="flex:5" title="Evaziv: 5"></span><span class="seg q-omis" style="flex:4" title="Omis: 4"></span><span class="seg q-redir" style="flex:2" title="Redirecționat: 2"></span><span class="seg q-ref" style="flex:4" title="Refuz motivat: 4"></span><span class="seg q-none" style="flex:2" title="Fără răspuns: 2"></span><span class="seg q-rect" style="flex:1" title="Rectificare: 1"></span></div>
 <p class="qa-sum-t"><b>8</b> din 33 răspunsuri acoperă complet întrebarea. <b>24</b> sunt parțiale, evazive, omise, redirecționate, refuzate sau lipsesc.</p></div>
-<div class="qa-filter" role="group" aria-label="Filtrează după etichetă"><button type="button" class="f on" data-f="all">Toate <b>33</b></button><button type="button" class="f q-ok" data-f="ok">Complet <b>8</b></button><button type="button" class="f q-part" data-f="part">Parțial <b>7</b></button><button type="button" class="f q-ev" data-f="ev">Evaziv <b>5</b></button><button type="button" class="f q-omis" data-f="omis">Omis <b>4</b></button><button type="button" class="f q-redir" data-f="redir">Redirecționat <b>2</b></button><button type="button" class="f q-ref" data-f="ref">Refuz motivat <b>4</b></button><button type="button" class="f q-none" data-f="none">Fără răspuns <b>2</b></button><button type="button" class="f q-rect" data-f="rect">Rectificare <b>1</b></button></div>
+<div class="qa-filter" role="group" aria-label="Filtrează după etichetă"><button type="button" class="qf on" data-f="all">Toate <b>33</b></button><button type="button" class="qf q-ok" data-f="ok">Complet <b>8</b></button><button type="button" class="qf q-part" data-f="part">Parțial <b>7</b></button><button type="button" class="qf q-ev" data-f="ev">Evaziv <b>5</b></button><button type="button" class="qf q-omis" data-f="omis">Omis <b>4</b></button><button type="button" class="qf q-redir" data-f="redir">Redirecționat <b>2</b></button><button type="button" class="qf q-ref" data-f="ref">Refuz motivat <b>4</b></button><button type="button" class="qf q-none" data-f="none">Fără răspuns <b>2</b></button><button type="button" class="qf q-rect" data-f="rect">Rectificare <b>1</b></button></div>
 <div class="qa-list">
 <article class="qa t-ok" data-tag="ok">
 <div class="qa-meta"><span class="qa-n">01</span><span class="qa-inst">Agenția de Mediu</span><span class="qa-d">Întrebat: 21.10.2026</span><span class="qa-d">Răspuns: 22.10, în 1 zi</span></div>
@@ -1072,7 +1087,7 @@ tr.st-ok td:first-child{box-shadow:inset 5px 0 0 #2f7a48}
 
 <footer><div class="wrap"><b>Dosarul Goian</b><br>Concluziile se bazează exclusiv pe informații oficiale: corespondența cu instituțiile statului, răspunsurile lor scrise, actele normative și declarațiile publice ale oficialilor. Nimeni nu este declarat vinovat.<br>Întocmit de Victor Cazac pe baza corespondenței oficiale din iulie-decembrie 2026. Actualizat la 16 decembrie 2026. Corecturile documentate sunt binevenite.</div></footer>
 <script>
-(function(){var bs=document.querySelectorAll('.qa-filter .f'),cs=document.querySelectorAll('.qa');
+(function(){var bs=document.querySelectorAll('.qa-filter .qf'),cs=document.querySelectorAll('.qa');
 bs.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');
 bs.forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
 cs.forEach(function(c){c.hidden=!(f==='all'||c.getAttribute('data-tag')===f)})})})})();
